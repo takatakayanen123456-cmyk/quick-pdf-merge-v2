@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>クイックPDF結合・ページ整理 v2｜PDF 結合 サーバー送信なし・PDF 画像 まとめて結合 無料</title>
-  <meta name="description" content="PDF 結合 サーバー送信なし・登録不要で使える無料ブラウザツール。PDF 画像 まとめて結合（JPG/PNG対応・A4自動統一）、PDF 特定ページ 抽出、請求書 PDF 結合 順番 並べ替え、90度回転がオフラインのブラウザ内で安全に完結します。">
+  <title>クイックPDF結合・ページ整理 v2｜サーバー送信なしでPDFと画像を無料結合</title>
+  <meta name="description" content="外部サーバーへのアップロード不要・登録不要で使える無料のPDF結合ブラウザツールです。PDFと画像（JPG/PNG）のA4サイズ統一結合、特定ページの抽出、請求書などの順番並べ替えや90度回転がオフラインの端末内で安全に完結します。">
   <meta name="theme-color" content="#0f766e">
   <meta name="format-detection" content="telephone=no">
 
-  <!--
-    Google AdSense 審査用コード枠（審査通過前はこのコメントを外すか、指示通りにheadへ設置してください）
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8713063737815422" crossorigin="anonymous"></script>
-  -->
+  <!-- Google AdSense 本番用スクリプト（審査・自動広告対応） -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8713063737815422" crossorigin="anonymous"></script>
 
   <style>
     :root {
@@ -220,9 +218,9 @@
       color: var(--primary);
     }
 
-    /* AdSense 広告スロット（審査前は非表示、審査通過後に .is-active を付与またはCSSを有効化） */
+    /* AdSense 広告スロット（display: block / 高さ固定なし・レスポンシブ自動調整） */
     .ad-slot {
-      display: none;
+      display: block;
       width: 100%;
       max-width: 100%;
       text-align: center;
@@ -233,9 +231,6 @@
     }
     .ad-slot-mid {
       margin: 28px auto;
-    }
-    .ad-slot-bottom {
-      margin: 28px auto 12px;
     }
 
     /* カード共通 */
@@ -873,7 +868,7 @@
         <div class="brand-icon" aria-hidden="true">PDF</div>
         <div>
           <h1 class="brand-title" data-i18n="app_title">クイックPDF結合・ページ整理 v2</h1>
-          <p class="brand-sub" data-i18n="app_subtitle">PDF 結合 サーバー送信なし｜PDF・画像(JPG/PNG)まとめて結合・特定ページ抽出</p>
+          <p class="brand-sub" data-i18n="app_subtitle">サーバー送信なしでPDF・画像(JPG/PNG)をまとめて結合・特定ページ抽出</p>
         </div>
       </div>
       <div class="header-actions">
@@ -912,8 +907,18 @@
       </div>
     </div>
 
-    <!-- AdSense 上部スロット（審査前は非表示） -->
-    <div id="adSlotTop" class="ad-slot ad-slot-top" aria-hidden="true"></div>
+    <!-- AdSense 上部広告ユニット（本番コード・display: block・高さ固定なし） -->
+    <div class="ad-slot ad-slot-top">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-8713063737815422"
+           data-ad-slot="6346072913"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+           (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
 
     <!-- 1. ファイル追加エリア -->
     <section class="card" aria-labelledby="uploadTitle">
@@ -971,9 +976,6 @@
       <div id="pagesGrid" class="pages-grid"></div>
     </section>
 
-    <!-- AdSense 中部スロット（誤タップ防止のため上下余白 margin: 28px auto を確保／審査前は非表示） -->
-    <div id="adSlotMid" class="ad-slot ad-slot-mid" aria-hidden="true"></div>
-
     <!-- 4. 結合・抽出ダウンロードエリア -->
     <section class="card" id="outputSection" style="display: none;">
       <h2 class="card-title" data-i18n="sec_output_title">4. ファイル名設定・PDFダウンロード</h2>
@@ -1026,13 +1028,23 @@
       </div>
     </section>
 
-    <!-- AdSense 下部スロット（審査前は非表示） -->
-    <div id="adSlotBottom" class="ad-slot ad-slot-bottom" aria-hidden="true"></div>
+    <!-- AdSense 中部広告ユニット（解説記事の上・display: block・高さ固定なし） -->
+    <div class="ad-slot ad-slot-mid">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-8713063737815422"
+           data-ad-slot="8178029333"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+           (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
 
     <!-- 解説記事・FAQセクション（SEO・AdSense審査対策・8言語完全連動） -->
     <article class="card article-section">
-      <h2 data-i18n="article_h2">PDF 結合 サーバー送信なし｜安全・無料で使えるブラウザ完結ツールの特徴と使い方</h2>
-      <p data-i18n="article_intro">「クイックPDF結合・ページ整理 v2」は、請求書や領収書、契約書などの機密書類を外部サーバーにアップロードすることなく、お使いのブラウザ内だけで安全に処理できる無料ツールです。PDF 画像 まとめて結合（JPG / PNG対応）、PDF 特定ページ 抽出、請求書 PDF 結合 順番 並べ替え、90度回転といった実務で必要な機能を、登録不要・オフライン対応で提供します。</p>
+      <h2 data-i18n="article_h2">サーバー送信なしでPDFを結合｜安全・無料で使えるブラウザ完結ツールの特徴と使い方</h2>
+      <p data-i18n="article_intro">「クイックPDF結合・ページ整理 v2」は、請求書や領収書、契約書などの機密書類を外部サーバーにアップロードすることなく、お使いのブラウザ内だけで安全に処理できる無料ツールです。PDFと画像（JPG / PNG）のまとめ結合、特定ページの抽出、請求書PDFの順番並べ替えや90度回転といった実務で必要な機能を、登録不要・オフライン対応で提供します。</p>
 
       <h3 data-i18n="article_h3_features">v2で追加・強化された便利なポイント</h3>
       <ul>
@@ -1073,775 +1085,856 @@
       </details>
     </article>
   </main>
-<!-- フッター（プライバシーポリシー・免責事項） -->
+<!-- フッター -->
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="./privacy.html" data-i18n="privacy_link">プライバシーポリシー</a>
-        <a href="#uploadTitle" data-i18n="footer_top_link">ツール上部へ戻る</a>
+        <a href="./privacy.html" data-i18n="footer_privacy">プライバシーポリシー</a>
+        <a href="mailto:kasimayu@orion.ocn.ne.jp" data-i18n="footer_contact">お問い合わせ</a>
       </div>
-      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
-        免責事項：本ツールはブラウザ内（ローカル環境）で動作する無料ユーティリティです。利用によって生じたいかなる損害（データ破損・レイアウト崩れ等）についても開発者は責任を負いません。重要な書類は必ず元ファイルのバックアップを保管してください。
-      </p>
-      <p style="margin-top: 8px; font-size: 12px;">© 2026 Quick PDF Merge &amp; Organize Tool</p>
+      <p data-i18n="footer_copy">© 2026 Quick PDF Merger v2 — All processing runs locally in your browser.</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">免責事項：本ツールは無料で提供されており、出力結果の正確性・完全性・特定目的への適合性についていかなる保証も行いません。本ツールの利用により生じた損害について開発者は責任を負いかねます。</p>
     </div>
   </footer>
 
-  <!-- トースト通知 -->
+  <!-- トースト -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- ローカル同梱 pdf-lib（外部CDN禁止・相対パス維持） -->
+  <!-- ローカル同梱 pdf-lib（外部CDN不使用） -->
   <script src="./pdf-lib.min.js"></script>
 
   <script>
     (function () {
       'use strict';
 
-      // ファイル別カラーラベル（最大8色ループ）
-      const FILE_COLORS = [
-        '#0f766e', // teal
-        '#2563eb', // blue
-        '#7c3aed', // violet
-        '#db2777', // pink
-        '#ea580c', // orange
-        '#0891b2', // cyan
-        '#4f46e5', // indigo
-        '#65a30d'  // lime
-      ];
-
-      // 主要8言語＋AUTO 辞書（前半：ja / en / zh / ko）
-      const translations = {
+      // ============================================================
+      // 1. 主要8言語 + AUTO 完全辞書
+      // ============================================================
+      const TRANSLATIONS = {
         ja: {
-          page_title: 'クイックPDF結合・ページ整理 v2｜PDF 結合 サーバー送信なし・PDF 画像 まとめて結合 無料',
-          app_title: 'クイックPDF結合・ページ整理 v2',
-          app_subtitle: 'PDF 結合 サーバー送信なし｜PDF・画像(JPG/PNG)まとめて結合・特定ページ抽出',
-          share_btn: '🔗 シェア',
-          disclaimer_bar_summary: '⚠ 免責事項・ご利用上の注意（タップして確認）',
-          disclaimer_bar_body: '本ツールはすべてのPDF・画像処理を端末のブラウザ内で実行します。処理結果の完全性や特定環境での動作を保証するものではありません。重要な請求書・契約書等は必ず元ファイルのバックアップを取った上でご利用ください。',
-          trust_banner_text: '🛡 外部送信ゼロ（端末内完結）：請求書・レシート・契約書も外部サーバーへ一切アップロードしません。',
-          badge_offline: 'オフライン動作',
-          badge_noreg: '登録不要・無料',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. PDF・画像ファイルを追加',
-          drop_title: 'ここにPDFまたは画像(JPG / PNG)をドロップ',
-          drop_sub: '複数ファイルの同時追加・混在結合に対応（サーバー送信なし）',
-          btn_select_files: 'ファイルを選択する',
-          opt_fit_a4: '画像をA4サイズ（縦横自動判定）に収めて余白調整する',
-          opt_fit_a4_note: 'レシートやスマホ撮影写真のサイズばらつきを防ぎます',
-          sec_files_title: '2. 読み込み済みファイル（カラー識別）',
-          btn_sort_asc: 'ファイル名 昇順↑',
-          btn_sort_desc: 'ファイル名 降順↓',
-          btn_clear_all: 'すべてクリア',
-          sec_pages_title: '3. ページの並べ替え・回転・削除・選択抽出',
-          btn_undo: '↩ 元に戻す',
-          btn_sel_all: '全選択',
-          btn_sel_odd: '奇数ページ',
-          btn_sel_even: '偶数ページ',
-          btn_sel_invert: '選択反転',
-          btn_rotate_sel: '選択を90°回転',
-          btn_del_sel: '選択を削除',
-          sec_output_title: '4. ファイル名設定・PDFダウンロード',
-          filename_placeholder: '保存するファイル名（.pdfは自動付与）',
-          btn_insert_date: '📅 今日の日付を挿入',
-          preset_label: 'ワンタップ追記：',
-          preset_invoice: '_請求書',
-          preset_receipt: '_領収書',
-          preset_contract: '_契約書',
-          preset_estimate: '_見積書',
-          preset_merged: '_結合済',
-          inline_trust_text: '🔒 処理は100%この端末のブラウザ内で実行されます（外部送信ゼロ）',
-          btn_merge_all: '📥 全ページを結合してダウンロード',
-          btn_extract_sel: '✂ 選択ページのみ抽出してダウンロード',
-          progress_processing: '処理中...',
-          result_done: 'PDFの生成・ダウンロードが完了しました。',
-          btn_clear_after_done: '🗑 作業データをすべてクリア（機密保護）',
-          result_disclaimer: '※生成されたPDFの内容・レイアウト・ページ順序は提出や保存の前に必ずご自身でご確認ください。',
-          article_h2: 'PDF 結合 サーバー送信なし｜安全・無料で使えるブラウザ完結ツールの特徴と使い方',
-          article_intro: '「クイックPDF結合・ページ整理 v2」は、請求書や領収書、契約書などの機密書類を外部サーバーにアップロードすることなく、お使いのブラウザ内だけで安全に処理できる無料ツールです。PDF 画像 まとめて結合（JPG / PNG対応）、PDF 特定ページ 抽出、請求書 PDF 結合 順番 並べ替え、90度回転といった実務で必要な機能を、登録不要・オフライン対応で提供します。',
-          article_h3_features: 'v2で追加・強化された便利なポイント',
-          article_feat_1: '<strong>ファイル別カラーラベル識別：</strong>複数ファイルを読み込んだ際、最大8色のアクセントカラーが自動割り当てされ、どのページがどのファイルか一瞬で見分けられます。',
-          article_feat_2: '<strong>PDFと画像（JPG / PNG）の混在結合＆A4自動統一：</strong>スマホで撮影したレシートや領収書画像をPDFと一緒に読み込めます。デフォルトONの「A4フィット」機能により、縦横を自動判定して余白を綺麗に整えます。',
-          article_feat_3: '<strong>選択ページのみ抽出＆元に戻す（Undo）：</strong>チェックを入れたページだけを別PDFとして即座に抽出できます。誤って削除・並べ替えをしても、直前最大10回までワンタップで元に戻せます。',
-          article_feat_4: '<strong>実務向けファイル名プリセット：</strong>今日の日付（YYYYMMDD）や「_請求書」「_領収書」などのタグをワンタップで挿入でき、ファイル整理の手間を減らせます。',
-          article_h3_howto: 'かんたん4ステップの使い方',
-          article_step_1: 'ドロップエリアにPDFまたは画像（JPG / PNG）を複数まとめて追加します。',
-          article_step_2: 'ファイル名昇順・降順ソートや、ドラッグ＆ドロップ・矢印ボタンでページの順番を並べ替えます。',
-          article_step_3: '必要に応じて90度回転や不要ページの削除、抽出したいページの選択を行います。',
-          article_step_4: 'ファイル名を設定し、「全ページを結合」または「選択ページのみ抽出」を押してダウンロードします。完了後は機密保護のため「すべてクリア」ボタンで端末メモリからデータを解放できます。',
-          article_h3_faq: 'よくある質問（FAQ）',
-          faq_q1: 'Q. 結合するファイルやページ数に制限はありますか？',
-          faq_a1: 'A. サーバー側の枚数制限や利用回数制限はありません（お使いのパソコン・スマートフォンのメモリ容量まで処理可能です）。ただし、極端に大容量のPDFや大量の画像を一度に処理すると動作が重くなる場合があります。',
-          faq_q2: 'Q. 本当に外部サーバーへファイルは送信されませんか？',
-          faq_a2: 'A. はい。本ツールはローカルに同梱されたpdf-libライブラリを使用し、すべての読み込み・結合・抽出・画像変換をブラウザのメモリ内で完結させています。ページを閉じたり「すべてクリア」を押すと、画像サムネイル用の一時データ（Blob URL）も即座に破棄されます。',
-          faq_q3: 'Q. パスワード付き（暗号化）PDFは結合できますか？',
-          faq_a3: 'A. いいえ。セキュリティ保護されたパスワード付きPDFは処理できません。あらかじめパスワードを解除してから再度お試しください。',
-          faq_q4: 'Q. オフライン環境やスマートフォンでも使えますか？',
-          faq_a4: 'A. はい。一度ページを開けば、外部通信なしで動作します。iPhone（Safari）やAndroid、Windows PCのブラウザに対応しており、入力時の自動ズームや横スクロールが起きない設計になっています。',
-          privacy_link: 'プライバシーポリシー',
-          footer_top_link: 'ツール上部へ戻る',
-          footer_disclaimer: '免責事項：本ツールはブラウザ内（ローカル環境）で動作する無料ユーティリティです。利用によって生じたいかなる損害（データ破損・レイアウト崩れ等）についても開発者は責任を負いません。重要な書類は必ず元ファイルのバックアップを保管してください。',
-          msg_sel_info: '{sel} / {total} 選択中',
-          msg_est_size: '推定サイズ: {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: 'パスワード付きPDFは処理できません。解除してから再度お試しください。',
-          msg_err_unsupported: '非対応のファイル形式が含まれています（PDF / JPG / PNG のみ対応）。',
-          msg_err_load: 'ファイルの読み込みに失敗しました: {name}',
-          msg_err_no_pages: '出力するページがありません。',
-          msg_err_no_selected: '抽出するページを選択してください。',
-          msg_err_pdflib: 'pdf-lib.min.js の読み込みに失敗しました。同階層に配置されているか確認してください。',
-          msg_toast_cleared: '作業データとメモリをすべてクリアしました',
-          msg_toast_undone: '直前の操作に戻しました',
-          msg_toast_copied: 'ツールのURLをコピーしました',
-          msg_toast_sorted_asc: 'ファイル名（昇順）で並べ替えました',
-          msg_toast_sorted_desc: 'ファイル名（降順）で並べ替えました',
-          msg_share_title: 'クイックPDF結合・ページ整理 v2',
-          msg_share_text: 'サーバー送信なし・登録不要でPDFと画像を安全に結合・抽出できる無料ブラウザツール'
+          page_title: "クイックPDF結合・ページ整理 v2｜サーバー送信なしでPDFと画像を無料結合",
+          app_title: "クイックPDF結合・ページ整理 v2",
+          app_subtitle: "サーバー送信なしでPDF・画像(JPG/PNG)をまとめて結合・特定ページ抽出",
+          share_btn: "🔗 シェア",
+          disclaimer_bar_summary: "⚠ 免責事項・ご利用上の注意（タップして確認）",
+          disclaimer_bar_body: "本ツールはすべてのPDF・画像処理を端末のブラウザ内で実行します。処理結果の完全性や特定環境での動作を保証するものではありません。重要な請求書・契約書等は必ず元ファイルのバックアップを取った上でご利用ください。",
+          trust_banner_text: "🛡 外部送信ゼロ（端末内完結）：請求書・レシート・契約書も外部サーバーへ一切アップロードしません。",
+          badge_offline: "オフライン動作",
+          badge_noreg: "登録不要・無料",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. PDF・画像ファイルを追加",
+          drop_title: "ここにPDFまたは画像(JPG / PNG)をドロップ",
+          drop_sub: "複数ファイルの同時追加・混在結合に対応（サーバー送信なし）",
+          btn_select_files: "ファイルを選択する",
+          opt_fit_a4: "画像をA4サイズ（縦横自動判定）に収めて余白調整する",
+          opt_fit_a4_note: "レシートやスマホ撮影写真のサイズばらつきを防ぎます",
+          sec_files_title: "2. 読み込み済みファイル（カラー識別）",
+          btn_sort_asc: "ファイル名 昇順↑",
+          btn_sort_desc: "ファイル名 降順↓",
+          btn_clear_all: "すべてクリア",
+          sec_pages_title: "3. ページの並べ替え・回転・削除・選択抽出",
+          btn_undo: "↩ 元に戻す",
+          btn_sel_all: "全選択",
+          btn_sel_odd: "奇数ページ",
+          btn_sel_even: "偶数ページ",
+          btn_sel_invert: "選択反転",
+          btn_rotate_sel: "選択を90°回転",
+          btn_del_sel: "選択を削除",
+          sec_output_title: "4. ファイル名設定・PDFダウンロード",
+          filename_placeholder: "保存するファイル名（.pdfは自動付与）",
+          btn_insert_date: "📅 今日の日付を挿入",
+          preset_label: "ワンタップ追記：",
+          preset_invoice: "_請求書",
+          preset_receipt: "_領収書",
+          preset_contract: "_契約書",
+          preset_estimate: "_見積書",
+          preset_merged: "_結合済",
+          inline_trust_text: "🔒 処理は100%この端末のブラウザ内で実行されます（外部送信ゼロ）",
+          btn_merge_all: "📥 全ページを結合してダウンロード",
+          btn_extract_sel: "✂ 選択ページのみ抽出してダウンロード",
+          progress_processing: "処理中...",
+          result_done: "PDFの生成・ダウンロードが完了しました。",
+          btn_clear_after_done: "🗑 作業データをすべてクリア（機密保護）",
+          result_disclaimer: "※生成されたPDFの内容・レイアウト・ページ順序は提出や保存の前に必ずご自身でご確認ください。",
+          article_h2: "サーバー送信なしでPDFを結合｜安全・無料で使えるブラウザ完結ツールの特徴と使い方",
+          article_intro: "「クイックPDF結合・ページ整理 v2」は、請求書や領収書、契約書などの機密書類を外部サーバーにアップロードすることなく、お使いのブラウザ内だけで安全に処理できる無料ツールです。PDFと画像（JPG / PNG）のまとめ結合、特定ページの抽出、請求書PDFの順番並べ替えや90度回転といった実務で必要な機能を、登録不要・オフライン対応で提供します。",
+          article_h3_features: "v2で追加・強化された便利なポイント",
+          article_feat_1: "<strong>ファイル別カラーラベル識別：</strong>複数ファイルを読み込んだ際、最大8色のアクセントカラーが自動割り当てされ、どのページがどのファイルか一瞬で見分けられます。",
+          article_feat_2: "<strong>PDFと画像（JPG / PNG）の混在結合＆A4自動統一：</strong>スマホで撮影したレシートや領収書画像をPDFと一緒に読み込めます。デフォルトONの「A4フィット」機能により、縦横を自動判定して余白を綺麗に整えます。",
+          article_feat_3: "<strong>選択ページのみ抽出＆元に戻す（Undo）：</strong>チェックを入れたページだけを別PDFとして即座に抽出できます。誤って削除・並べ替えをしても、直前最大10回までワンタップで元に戻せます。",
+          article_feat_4: "<strong>実務向けファイル名プリセット：</strong>今日の日付（YYYYMMDD）や「_請求書」「_領収書」などのタグをワンタップで挿入でき、ファイル整理の手間を減らせます。",
+          article_h3_howto: "かんたん4ステップの使い方",
+          article_step_1: "ドロップエリアにPDFまたは画像（JPG / PNG）を複数まとめて追加します。",
+          article_step_2: "ファイル名昇順・降順ソートや、ドラッグ＆ドロップ・矢印ボタンでページの順番を並べ替えます。",
+          article_step_3: "必要に応じて90度回転や不要ページの削除、抽出したいページの選択を行います。",
+          article_step_4: "ファイル名を設定し、「全ページを結合」または「選択ページのみ抽出」を押してダウンロードします。完了後は機密保護のため「すべてクリア」ボタンで端末メモリからデータを解放できます。",
+          article_h3_faq: "よくある質問（FAQ）",
+          faq_q1: "Q. 結合するファイルやページ数に制限はありますか？",
+          faq_a1: "A. サーバー側の枚数制限や利用回数制限はありません（お使いのパソコン・スマートフォンのメモリ容量まで処理可能です）。ただし、極端に大容量のPDFや大量の画像を一度に処理すると動作が重くなる場合があります。",
+          faq_q2: "Q. 本当に外部サーバーへファイルは送信されませんか？",
+          faq_a2: "A. はい。本ツールはローカルに同梱されたpdf-libライブラリを使用し、すべての読み込み・結合・抽出・画像変換をブラウザのメモリ内で完結させています。ページを閉じたり「すべてクリア」を押すと、画像サムネイル用の一時データ（Blob URL）も即座に破棄されます。",
+          faq_q3: "Q. パスワード付き（暗号化）PDFは結合できますか？",
+          faq_a3: "A. いいえ。セキュリティ保護されたパスワード付きPDFは処理できません。あらかじめパスワードを解除してから再度お試しください。",
+          faq_q4: "Q. オフライン環境やスマートフォンでも使えますか？",
+          faq_a4: "A. はい。一度ページを開けば、外部通信なしで動作します。iPhone（Safari）やAndroid、Windows PCのブラウザに対応しており、入力時の自動ズームや横スクロールが起きない設計になっています。",
+          footer_privacy: "プライバシーポリシー",
+          footer_contact: "お問い合わせ",
+          footer_copy: "© 2026 Quick PDF Merger v2 — すべての処理はお使いのブラウザ内で完結します。",
+          footer_disclaimer: "免責事項：本ツールは無料で提供されており、出力結果の正確性・完全性・特定目的への適合性についていかなる保証も行いません。本ツールの利用により生じた損害について開発者は責任を負いかねます。",
+          sel_info_tpl: "{sel} / {total} 選択中",
+          est_size_tpl: "推定サイズ: {size}",
+          pages_unit: "ページ",
+          img_label: "画像",
+          err_encrypted: "「{name}」はパスワード保護（暗号化）されているため読み込めません。解除してから再度お試しください。",
+          err_unsupported: "「{name}」は未対応の形式です（PDF / JPG / PNG のみ対応）。",
+          err_corrupted: "「{name}」の読み込みに失敗しました。ファイルが破損している可能性があります。",
+          err_no_lib: "PDF処理ライブラリ（pdf-lib.min.js）が見つかりません。同じフォルダに配置されているか確認してください。",
+          err_no_selection: "抽出または操作するページを1ページ以上選択してください。",
+          err_no_pages: "処理するページがありません。",
+          toast_undone: "直前の操作を元に戻しました",
+          toast_cleared: "すべての作業データと一時メモリをクリアしました",
+          toast_sorted_asc: "ファイル名の昇順で並べ替えました",
+          toast_sorted_desc: "ファイル名の降順で並べ替えました",
+          toast_copied: "URLをクリップボードにコピーしました",
+          toast_shared: "シェア画面を開きました",
+          toast_date_added: "今日の日付を挿入しました",
+          toast_preset_added: "タグを追加しました",
+          confirm_clear: "読み込んだファイルと編集内容をすべてクリアして、端末メモリから解放しますか？",
+          btn_title_left: "前へ移動",
+          btn_title_right: "次へ移動",
+          btn_title_rotate: "90度回転",
+          btn_title_delete: "このページを削除"
         },
         en: {
-          page_title: 'Quick PDF Merge & Organize v2 | Merge PDF and JPG Free No Upload',
-          app_title: 'Quick PDF Merge & Organize v2',
-          app_subtitle: 'Combine PDF Client Side No Limit | Merge PDF & JPG/PNG, Extract PDF Pages Offline Browser',
-          share_btn: '🔗 Share',
-          disclaimer_bar_summary: '⚠ Disclaimer & Important Notes (Tap to view)',
-          disclaimer_bar_body: 'This tool processes all PDF and image files directly inside your browser. We do not guarantee perfection or compatibility in every environment. Please keep backups of important invoices and contracts.',
-          trust_banner_text: '🛡 Zero Server Upload (100% Local): Invoices, receipts, and contracts never leave your device.',
-          badge_offline: 'Works Offline',
-          badge_noreg: 'No Sign-Up / Free',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. Add PDF & Image Files',
-          drop_title: 'Drop PDF or Image (JPG / PNG) files here',
-          drop_sub: 'Supports mixing multiple PDFs and images (no upload required)',
-          btn_select_files: 'Select Files',
-          opt_fit_a4: 'Fit images to A4 size (auto orientation) with neat margins',
-          opt_fit_a4_note: 'Prevents uneven page sizes from receipts or smartphone photos',
-          sec_files_title: '2. Loaded Files (Color-Coded)',
-          btn_sort_asc: 'Name A→Z ↑',
-          btn_sort_desc: 'Name Z→A ↓',
-          btn_clear_all: 'Clear All',
-          sec_pages_title: '3. Reorder, Rotate, Delete & Extract Pages',
-          btn_undo: '↩ Undo',
-          btn_sel_all: 'Select All',
-          btn_sel_odd: 'Odd Pages',
-          btn_sel_even: 'Even Pages',
-          btn_sel_invert: 'Invert',
-          btn_rotate_sel: 'Rotate 90°',
-          btn_del_sel: 'Delete Selected',
-          sec_output_title: '4. Output Filename & Download',
-          filename_placeholder: 'Output filename (.pdf added automatically)',
-          btn_insert_date: '📅 Insert Today',
-          preset_label: 'Quick append:',
-          preset_invoice: '_invoice',
-          preset_receipt: '_receipt',
-          preset_contract: '_contract',
-          preset_estimate: '_estimate',
-          preset_merged: '_merged',
-          inline_trust_text: '🔒 100% processed locally in your browser (Zero external transfer)',
-          btn_merge_all: '📥 Merge All Pages & Download',
-          btn_extract_sel: '✂ Extract Selected Pages Only',
-          progress_processing: 'Processing...',
-          result_done: 'Your PDF has been generated and downloaded.',
-          btn_clear_after_done: '🗑 Clear All Data (Protect Privacy)',
-          result_disclaimer: '*Please verify the generated PDF content, layout, and page order before submitting or storing.',
-          article_h2: 'Merge PDF and JPG Free No Upload | Features & How to Use Safely',
-          article_intro: 'Quick PDF Merge & Organize v2 is a secure PDF combiner for invoices, receipts, and contracts. You can combine PDF client side with no server-side limit, extract PDF pages offline in your browser, and rotate and merge PDF safely without any registration.',
-          article_h3_features: 'What is New & Improved in v2',
-          article_feat_1: '<strong>Color-Coded File Labels:</strong> Up to 8 calm accent colors are automatically assigned to each file so you can tell which page belongs to which file at a glance.',
-          article_feat_2: '<strong>Mix PDF & JPG/PNG + Auto A4 Fit:</strong> Add receipts or photos alongside PDFs. The default A4-fit option detects portrait/landscape automatically and aligns margins cleanly.',
-          article_feat_3: '<strong>Extract Selected Pages & Undo:</strong> Export only checked pages into a separate PDF instantly. Undo supports up to 10 recent steps for accidental deletions or reorders.',
-          article_feat_4: '<strong>Business Filename Presets:</strong> Append today’s date (YYYYMMDD) or tags like _invoice and _receipt with a single tap.',
-          article_h3_howto: 'Easy 4-Step Guide',
-          article_step_1: 'Add multiple PDF or image (JPG / PNG) files into the drop area.',
-          article_step_2: 'Sort by filename A–Z/Z–A, or reorder individual pages with drag-and-drop or arrow buttons.',
-          article_step_3: 'Rotate pages 90°, delete unwanted pages, or select specific pages to extract.',
-          article_step_4: 'Set your filename and download. Use Clear All afterwards to immediately wipe thumbnails and memory.',
-          article_h3_faq: 'Frequently Asked Questions (FAQ)',
-          faq_q1: 'Q. Is there any file or page limit?',
-          faq_a1: 'A. There is no server-side page limit or usage cap (you can process as much as your device memory allows). Very large files may take longer on low-memory devices.',
-          faq_q2: 'Q. Are my files really never uploaded?',
-          faq_a2: 'A. Yes. This tool uses a locally bundled pdf-lib library. All reading, merging, extracting, and image conversion happen entirely inside your browser memory, and image Blob URLs are revoked on clear or delete.',
-          faq_q3: 'Q. Can I merge password-protected (encrypted) PDFs?',
-          faq_a3: 'A. No. Password-protected PDFs cannot be processed. Please remove the password first and try again.',
-          faq_q4: 'Q. Does it work offline and on smartphones?',
-          faq_a4: 'A. Yes. Once loaded, it runs without external network calls on iPhone (Safari), Android, and desktop browsers with zoom-free, horizontal-scroll-free UI.',
-          privacy_link: 'Privacy Policy',
-          footer_top_link: 'Back to Top',
-          footer_disclaimer: 'Disclaimer: This free utility runs locally in your browser. The developer assumes no liability for any damages, data loss, or layout issues. Always keep backups of important files.',
-          msg_sel_info: '{sel} / {total} selected',
-          msg_est_size: 'Est. size: {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: 'Password-protected PDFs cannot be processed. Please unlock and try again.',
-          msg_err_unsupported: 'Unsupported file format included (PDF / JPG / PNG only).',
-          msg_err_load: 'Failed to load file: {name}',
-          msg_err_no_pages: 'No pages available to export.',
-          msg_err_no_selected: 'Please select at least one page to extract.',
-          msg_err_pdflib: 'Failed to load pdf-lib.min.js. Please ensure it is in the same directory.',
-          msg_toast_cleared: 'All working data and memory cleared',
-          msg_toast_undone: 'Reverted to previous state',
-          msg_toast_copied: 'Tool URL copied to clipboard',
-          msg_toast_sorted_asc: 'Sorted by filename (A→Z)',
-          msg_toast_sorted_desc: 'Sorted by filename (Z→A)',
-          msg_share_title: 'Quick PDF Merge & Organize v2',
-          msg_share_text: 'Free offline browser tool to merge PDF & JPG and extract pages with zero upload.'
+          page_title: "Quick PDF Merger v2 | Free Local PDF & Image Combiner Without Server Upload",
+          app_title: "Quick PDF Merger v2",
+          app_subtitle: "Combine PDF & images (JPG/PNG) locally with zero server upload and extract pages",
+          share_btn: "🔗 Share",
+          disclaimer_bar_summary: "⚠ Disclaimer & Notice (Tap to read)",
+          disclaimer_bar_body: "All PDF and image processing runs strictly inside your browser. Accuracy or compatibility with every file cannot be guaranteed. Please keep backups of important invoices or contracts before processing.",
+          trust_banner_text: "🛡 Zero Server Upload (100% Local): Invoices, receipts, and contracts never leave your device.",
+          badge_offline: "Works Offline",
+          badge_noreg: "Free & No Sign-up",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. Add PDF or Image Files",
+          drop_title: "Drop PDF or image files (JPG / PNG) here",
+          drop_sub: "Supports multiple files & mixed PDF/image merging without uploading",
+          btn_select_files: "Select Files",
+          opt_fit_a4: "Auto-fit images to A4 size (auto portrait/landscape with margin)",
+          opt_fit_a4_note: "Prevents inconsistent sizes from receipt photos and scans",
+          sec_files_title: "2. Loaded Files (Color-Coded)",
+          btn_sort_asc: "Name A→Z↑",
+          btn_sort_desc: "Name Z→A↓",
+          btn_clear_all: "Clear All",
+          sec_pages_title: "3. Reorder, Rotate, Delete & Extract Pages",
+          btn_undo: "↩ Undo",
+          btn_sel_all: "Select All",
+          btn_sel_odd: "Odd Pages",
+          btn_sel_even: "Even Pages",
+          btn_sel_invert: "Invert",
+          btn_rotate_sel: "Rotate Selected 90°",
+          btn_del_sel: "Delete Selected",
+          sec_output_title: "4. Output Filename & Download",
+          filename_placeholder: "Output filename (.pdf added automatically)",
+          btn_insert_date: "📅 Insert Today's Date",
+          preset_label: "Quick Tags:",
+          preset_invoice: "_Invoice",
+          preset_receipt: "_Receipt",
+          preset_contract: "_Contract",
+          preset_estimate: "_Estimate",
+          preset_merged: "_Merged",
+          inline_trust_text: "🔒 100% processed locally in your browser (Zero upload)",
+          btn_merge_all: "📥 Merge All & Download",
+          btn_extract_sel: "✂ Extract Selected Pages Only",
+          progress_processing: "Processing...",
+          result_done: "Your PDF has been generated and downloaded.",
+          btn_clear_after_done: "🗑 Clear All Data (Privacy)",
+          result_disclaimer: "*Please review the generated PDF layout, content, and page order before submitting or archiving.",
+          article_h2: "Merge PDFs Without Uploading to a Server | Features & How to Use",
+          article_intro: "Quick PDF Merger v2 is a free, privacy-first browser utility designed to merge PDFs and images (JPG/PNG), extract specific pages, reorder invoice sheets, and rotate pages completely offline inside your device.",
+          article_h3_features: "Key Improvements in v2",
+          article_feat_1: "<strong>Color-Coded File Identification:</strong> Up to 8 accent colors automatically label each file so you can recognize page origins at a glance.",
+          article_feat_2: "<strong>Mixed PDF & Image Merge with A4 Auto-Fit:</strong> Combine receipts or smartphone photos with PDFs seamlessly. A4 auto-fit is enabled by default for clean margins.",
+          article_feat_3: "<strong>Selected Page Extraction & Undo:</strong> Export only checked pages into a new PDF, and undo accidental edits or deletions up to 10 steps.",
+          article_feat_4: "<strong>Business Filename Presets:</strong> Insert today's date (YYYYMMDD) or tags like _Invoice and _Receipt in one tap.",
+          article_h3_howto: "4 Simple Steps",
+          article_step_1: "Add multiple PDF or JPG/PNG files into the drop area.",
+          article_step_2: "Sort files A-Z/Z-A or drag & drop cards / use arrow buttons to reorder pages.",
+          article_step_3: "Rotate 90°, delete unwanted pages, or select specific pages for extraction.",
+          article_step_4: "Set the filename and click Merge All or Extract Selected. Clear data afterwards to free device memory.",
+          article_h3_faq: "Frequently Asked Questions (FAQ)",
+          faq_q1: "Q. Are there any page or file limits?",
+          faq_a1: "A. There are no server-side limits. Performance depends solely on your device's available memory.",
+          faq_q2: "Q. Are files really never uploaded?",
+          faq_a2: "A. Yes. Using a locally bundled pdf-lib library, every operation runs entirely inside browser memory. Clearing data revokes temporary image URLs immediately.",
+          faq_q3: "Q. Can I merge password-protected PDFs?",
+          faq_a3: "A. No. Encrypted PDFs cannot be processed. Please remove the password before adding the file.",
+          faq_q4: "Q. Does it work offline and on iPhone?",
+          faq_a4: "A. Yes. Once loaded, it runs without internet access on iPhone Safari, Android, and Windows PCs without auto-zoom issues.",
+          footer_privacy: "Privacy Policy",
+          footer_contact: "Contact",
+          footer_copy: "© 2026 Quick PDF Merger v2 — All processing runs locally in your browser.",
+          footer_disclaimer: "Disclaimer: This tool is provided free of charge without warranties of any kind. The developer is not liable for damages arising from its use.",
+          sel_info_tpl: "{sel} / {total} selected",
+          est_size_tpl: "Est. size: {size}",
+          pages_unit: "pages",
+          img_label: "IMG",
+          err_encrypted: "'{name}' is password-protected (encrypted) and cannot be loaded. Please unlock it first.",
+          err_unsupported: "'{name}' is unsupported (PDF / JPG / PNG only).",
+          err_corrupted: "Failed to read '{name}'. The file may be corrupted.",
+          err_no_lib: "pdf-lib.min.js was not found. Make sure it is placed in the same directory.",
+          err_no_selection: "Please select at least one page.",
+          err_no_pages: "No pages available to process.",
+          toast_undone: "Last action undone",
+          toast_cleared: "All working data cleared from memory",
+          toast_sorted_asc: "Sorted by filename (A→Z)",
+          toast_sorted_desc: "Sorted by filename (Z→A)",
+          toast_copied: "URL copied to clipboard",
+          toast_shared: "Share sheet opened",
+          toast_date_added: "Today's date inserted",
+          toast_preset_added: "Tag appended",
+          confirm_clear: "Clear all loaded files and edits from memory?",
+          btn_title_left: "Move left",
+          btn_title_right: "Move right",
+          btn_title_rotate: "Rotate 90°",
+          btn_title_delete: "Delete page"
         },
         zh: {
-          page_title: '快速PDF合并与页面整理 v2｜无服务器上传・免费合并PDF与图片',
-          app_title: '快速PDF合并与页面整理 v2',
-          app_subtitle: 'PDF合并无上传｜PDF与图片(JPG/PNG)混合合并・离线提取指定页面',
-          share_btn: '🔗 分享',
-          disclaimer_bar_summary: '⚠ 免责声明与注意事项（点击展开）',
-          disclaimer_bar_body: '本工具所有PDF和图片处理均在您的浏览器本地完成。不保证所有文件都能完美处理，重要发票或合同请先备份原文件。',
-          trust_banner_text: '🛡 零外部传输（本地完成）：发票、收据和合同绝不上传至任何外部服务器。',
-          badge_offline: '离线可用',
-          badge_noreg: '免注册・免费',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. 添加PDF与图片文件',
-          drop_title: '将PDF或图片(JPG / PNG)拖放到此处',
-          drop_sub: '支持多文件同时添加与混合合并（无需上传）',
-          btn_select_files: '选择文件',
-          opt_fit_a4: '将图片自动适配A4尺寸（自动判断横竖）并留白',
-          opt_fit_a4_note: '防止收据或手机照片尺寸不一',
-          sec_files_title: '2. 已加载文件（颜色区分）',
-          btn_sort_asc: '文件名 升序↑',
-          btn_sort_desc: '文件名 降序↓',
-          btn_clear_all: '全部清空',
-          sec_pages_title: '3. 页面排序・旋转・删除・选择提取',
-          btn_undo: '↩ 撤销',
-          btn_sel_all: '全选',
-          btn_sel_odd: '奇数页',
-          btn_sel_even: '偶数页',
-          btn_sel_invert: '反选',
-          btn_rotate_sel: '旋转90°',
-          btn_del_sel: '删除所选',
-          sec_output_title: '4. 文件名设置与PDF下载',
-          filename_placeholder: '保存的文件名（自动添加.pdf）',
-          btn_insert_date: '📅 插入今天日期',
-          preset_label: '一键追加：',
-          preset_invoice: '_发票',
-          preset_receipt: '_收据',
-          preset_contract: '_合同',
-          preset_estimate: '_报价单',
-          preset_merged: '_已合并',
-          inline_trust_text: '🔒 100%在本地浏览器内处理（零外部传输）',
-          btn_merge_all: '📥 合并全部页面并下载',
-          btn_extract_sel: '✂ 仅提取所选页面并下载',
-          progress_processing: '处理中...',
-          result_done: 'PDF已生成并完成下载。',
-          btn_clear_after_done: '🗑 清空所有工作数据（保护隐私）',
-          result_disclaimer: '※请在提交或保存前自行确认生成的PDF内容、排版和页序。',
-          article_h2: '无服务器上传合并PDF｜安全免费的浏览器工具特点与用法',
-          article_intro: '本工具支持在浏览器本地安全合并PDF和图片(JPG/PNG)，免注册、可离线使用，非常适合处理发票排序、提取指定页面与90度旋转。',
-          article_h3_features: 'v2新增与增强功能',
-          article_feat_1: '<strong>文件颜色标签：</strong>最多自动分配8种柔和配色，一眼区分每一页的来源文件。',
-          article_feat_2: '<strong>PDF与图片混合合并+A4自动统一：</strong>默认开启A4适配，自动识别横竖方向。',
-          article_feat_3: '<strong>仅提取所选页面与撤销(Undo)：</strong>最多支持10步撤销，防止误删或误排序。',
-          article_feat_4: '<strong>实用文件名预设：</strong>一键插入日期(YYYYMMDD)与常用标签。',
-          article_h3_howto: '简单4步使用方法',
-          article_step_1: '将多个PDF或JPG/PNG图片添加到上传区。',
-          article_step_2: '按文件名排序，或拖放/点击箭头调整页面顺序。',
-          article_step_3: '按需旋转90°、删除多余页或勾选要提取的页面。',
-          article_step_4: '设置文件名并下载，完成后点击“全部清空”释放内存。',
-          article_h3_faq: '常见问题（FAQ）',
-          faq_q1: 'Q. 文件或页数有限制吗？',
-          faq_a1: 'A. 服务器端无页数限制（取决于您设备的可用内存容量）。',
-          faq_q2: 'Q. 文件真的不会上传吗？',
-          faq_a2: 'A. 是的。使用本地pdf-lib处理，关闭或清空时立即释放图片Blob URL。',
-          faq_q3: 'Q. 可以合并带密码的PDF吗？',
-          faq_a3: 'A. 不可以。请先解除密码后再试。',
-          faq_q4: 'Q. 支持离线和手机吗？',
-          faq_a4: 'A. 支持。适配iPhone Safari、Android及电脑浏览器。',
-          privacy_link: '隐私政策',
-          footer_top_link: '返回顶部',
-          footer_disclaimer: '免责声明：本工具在本地浏览器运行，开发者不对任何数据损坏或排版问题承担责任。',
-          msg_sel_info: '已选 {sel} / {total}',
-          msg_est_size: '预计大小: {size}',
-          msg_pages_unit: '{n}页',
-          msg_err_encrypted: '无法处理带密码的PDF，请解除密码后再试。',
-          msg_err_unsupported: '包含不支持的格式（仅支持 PDF / JPG / PNG）。',
-          msg_err_load: '文件加载失败: {name}',
-          msg_err_no_pages: '没有可导出的页面。',
-          msg_err_no_selected: '请选择要提取的页面。',
-          msg_err_pdflib: '无法加载 pdf-lib.min.js，请确认文件位于同级目录。',
-          msg_toast_cleared: '已清空所有数据和内存',
-          msg_toast_undone: '已撤销上一步操作',
-          msg_toast_copied: '已复制工具链接',
-          msg_toast_sorted_asc: '已按文件名升序排列',
-          msg_toast_sorted_desc: '已按文件名降序排列',
-          msg_share_title: '快速PDF合并与页面整理 v2',
-          msg_share_text: '零上传、免注册的免费PDF与图片合并提取浏览器工具'
+          page_title: "快捷PDF合并与页面整理 v2｜无需上传服务器的免费PDF与图片合并工具",
+          app_title: "快捷PDF合并・页面整理 v2",
+          app_subtitle: "无需上传服务器，本地安全合并PDF与图片(JPG/PNG)并提取指定页面",
+          share_btn: "🔗 分享",
+          disclaimer_bar_summary: "⚠ 免责声明与注意事项（点击展开）",
+          disclaimer_bar_body: "本工具在您的浏览器本地完成所有PDF与图片处理，不保证在所有环境或文件下完全兼容。处理重要发票或合同时请先备份原文件。",
+          trust_banner_text: "🛡 零外部上传（纯本地处理）：发票、收据与合同绝不会离开您的设备。",
+          badge_offline: "离线可用",
+          badge_noreg: "免费免注册",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. 添加PDF或图片文件",
+          drop_title: "将PDF或图片(JPG / PNG)拖放到此处",
+          drop_sub: "支持多文件同时添加与混合合并（无服务器上传）",
+          btn_select_files: "选择文件",
+          opt_fit_a4: "自动将图片适配为A4尺寸（自动横竖版与留白）",
+          opt_fit_a4_note: "防止收据和手机照片尺寸不统一",
+          sec_files_title: "2. 已加载文件（颜色区分）",
+          btn_sort_asc: "文件名 升序↑",
+          btn_sort_desc: "文件名 降序↓",
+          btn_clear_all: "全部清空",
+          sec_pages_title: "3. 页面排序、旋转、删除与选择提取",
+          btn_undo: "↩ 撤销",
+          btn_sel_all: "全选",
+          btn_sel_odd: "奇数页",
+          btn_sel_even: "偶数页",
+          btn_sel_invert: "反选",
+          btn_rotate_sel: "选中旋转90°",
+          btn_del_sel: "删除选中",
+          sec_output_title: "4. 文件名设置与PDF下载",
+          filename_placeholder: "输出文件名（自动添加.pdf）",
+          btn_insert_date: "📅 插入今日日期",
+          preset_label: "快捷标签：",
+          preset_invoice: "_发票",
+          preset_receipt: "_收据",
+          preset_contract: "_合同",
+          preset_estimate: "_报价单",
+          preset_merged: "_已合并",
+          inline_trust_text: "🔒 100%在当前设备浏览器内处理（零上传）",
+          btn_merge_all: "📥 合并全部页面并下载",
+          btn_extract_sel: "✂ 仅提取选中页面并下载",
+          progress_processing: "处理中...",
+          result_done: "PDF已生成并开始下载。",
+          btn_clear_after_done: "🗑 清空所有工作数据（保护隐私）",
+          result_disclaimer: "※提交或保存前，请务必自行检查生成的PDF内容与顺序。",
+          article_h2: "无需上传服务器的PDF合并工具｜功能特点与使用教程",
+          article_intro: "快捷PDF合并・页面整理 v2 是一款免费、安全的纯本地浏览器工具。可将发票、收据与图片(JPG/PNG)直接合并为PDF，支持指定页面提取、排序与90度旋转。",
+          article_h3_features: "v2 核心升级亮点",
+          article_feat_1: "<strong>文件颜色标签区分：</strong>自动分配最多8种颜色，轻松分辨每页来源。",
+          article_feat_2: "<strong>PDF与图片混合合并及A4自动适配：</strong>默认开启A4适应模式，让手机拍摄的收据整齐美观。",
+          article_feat_3: "<strong>指定页提取与撤销（Undo）：</strong>仅导出勾选页面，误删可一键撤销（最多10步）。",
+          article_feat_4: "<strong>办公文件名快捷标签：</strong>一键插入今日日期和常用标签。",
+          article_h3_howto: "简单4步操作",
+          article_step_1: "将多个PDF或JPG/PNG图片添加到上传区域。",
+          article_step_2: "按文件名排序，或拖拽卡片及点击箭头调整顺序。",
+          article_step_3: "旋转、删除不需要的页面，或勾选需要提取的页面。",
+          article_step_4: "设置文件名并点击合并或提取下载，完成后可一键清空内存。",
+          article_h3_faq: "常见问题（FAQ）",
+          faq_q1: "Q. 文件或页数有限制吗？",
+          faq_a1: "A. 无服务器限制，仅取决于您设备的内存容量。",
+          faq_q2: "Q. 文件真的不会上传吗？",
+          faq_a2: "A. 是的，使用本地打包的pdf-lib库，所有处理均在浏览器内存中完成。",
+          faq_q3: "Q. 支持加密PDF吗？",
+          faq_a3: "A. 不支持。请先解除密码后再试。",
+          faq_q4: "Q. 支持离线和手机使用吗？",
+          faq_a4: "A. 支持。加载后无需联网即可在iPhone Safari、Android及PC上使用。",
+          footer_privacy: "隐私政策",
+          footer_contact: "联系我们",
+          footer_copy: "© 2026 Quick PDF Merger v2 — 所有处理均在本地浏览器完成。",
+          footer_disclaimer: "免责声明：本工具免费提供，不承担因使用本工具造成的任何直接或间接损失。",
+          sel_info_tpl: "已选 {sel} / {total}",
+          est_size_tpl: "预计大小: {size}",
+          pages_unit: "页",
+          img_label: "图片",
+          err_encrypted: "「{name}」已加密，无法读取。请先解除密码。",
+          err_unsupported: "不支持「{name}」格式（仅支持 PDF / JPG / PNG）。",
+          err_corrupted: "读取「{name}」失败，文件可能已损坏。",
+          err_no_lib: "未找到 pdf-lib.min.js，请确认文件位于同一目录。",
+          err_no_selection: "请至少选择1个页面。",
+          err_no_pages: "没有可处理的页面。",
+          toast_undone: "已撤销上一步操作",
+          toast_cleared: "已清空所有数据与临时内存",
+          toast_sorted_asc: "已按文件名升序排列",
+          toast_sorted_desc: "已按文件名降序排列",
+          toast_copied: "链接已复制到剪贴板",
+          toast_shared: "已打开分享窗口",
+          toast_date_added: "已插入今日日期",
+          toast_preset_added: "已添加标签",
+          confirm_clear: "确定要清空所有已加载文件和编辑内容吗？",
+          btn_title_left: "前移",
+          btn_title_right: "后移",
+          btn_title_rotate: "旋转90°",
+          btn_title_delete: "删除此页"
         },
         ko: {
-          page_title: '빠른 PDF 병합·페이지 정리 v2｜서버 전송 없는 무료 PDF·이미지 병합',
-          app_title: '빠른 PDF 병합·페이지 정리 v2',
-          app_subtitle: '서버 전송 없음｜PDF·이미지(JPG/PNG) 통합 병합・특정 페이지 추출',
-          share_btn: '🔗 공유',
-          disclaimer_bar_summary: '⚠ 면책 조항 및 주의사항 (탭하여 확인)',
-          disclaimer_bar_body: '본 도구는 모든 PDF·이미지 처리를 기기 브라우저 내에서 실행합니다. 중요한 청구서나 계약서는 반드시 원본을 백업하세요.',
-          trust_banner_text: '🛡 외부 전송 제로(기기 내 완결): 청구서·영수증·계약서가 외부 서버로 업로드되지 않습니다.',
-          badge_offline: '오프라인 작동',
-          badge_noreg: '가입 불필요・무료',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. PDF·이미지 파일 추가',
-          drop_title: '여기에 PDF 또는 이미지(JPG / PNG)를 놓으세요',
-          drop_sub: '여러 파일 동시 추가 및 혼합 병합 지원 (서버 전송 없음)',
-          btn_select_files: '파일 선택',
-          opt_fit_a4: '이미지를 A4 크기(가로·세로 자동 판별)에 맞춰 여백 조정',
-          opt_fit_a4_note: '영수증이나 스마트폰 사진 크기 차이를 방지합니다',
-          sec_files_title: '2. 불러온 파일 목록 (색상 구분)',
-          btn_sort_asc: '파일명 오름차순↑',
-          btn_sort_desc: '파일명 내림차순↓',
-          btn_clear_all: '모두 지우기',
-          sec_pages_title: '3. 페이지 정렬·회전·삭제·선택 추출',
-          btn_undo: '↩ 실행 취소',
-          btn_sel_all: '전체 선택',
-          btn_sel_odd: '홀수 페이지',
-          btn_sel_even: '짝수 페이지',
-          btn_sel_invert: '선택 반전',
-          btn_rotate_sel: '90° 회전',
-          btn_del_sel: '선택 삭제',
-          sec_output_title: '4. 파일명 설정 및 PDF 다운로드',
-          filename_placeholder: '저장할 파일명 (.pdf 자동 추가)',
-          btn_insert_date: '📅 오늘 날짜 삽입',
-          preset_label: '원탭 추가:',
-          preset_invoice: '_청구서',
-          preset_receipt: '_영수증',
-          preset_contract: '_계약서',
-          preset_estimate: '_견적서',
-          preset_merged: '_병합됨',
-          inline_trust_text: '🔒 100% 이 기기의 브라우저 내에서 처리됩니다 (외부 전송 제로)',
-          btn_merge_all: '📥 전체 페이지 병합 다운로드',
-          btn_extract_sel: '✂ 선택 페이지만 추출 다운로드',
-          progress_processing: '처리 중...',
-          result_done: 'PDF 생성 및 다운로드가 완료되었습니다.',
-          btn_clear_after_done: '🗑 작업 데이터 모두 지우기 (보안 보호)',
-          result_disclaimer: '※제출 또는 저장 전 생성된 PDF 내용과 순서를 반드시 확인하세요.',
-          article_h2: '서버 전송 없는 PDF 병합｜안전하고 무료인 브라우저 도구 특징',
-          article_intro: '기밀 문서를 외부 서버에 올리지 않고 브라우저 내에서 PDF와 JPG/PNG 이미지를 병합, 추출, 회전할 수 있는 무료 도구입니다.',
-          article_h3_features: 'v2 강화 포인트',
-          article_feat_1: '<strong>파일별 색상 라벨:</strong> 최대 8가지 색상으로 파일 출처를 한눈에 구분합니다.',
-          article_feat_2: '<strong>PDF+이미지 혼합 병합 및 A4 자동 맞춤:</strong> 기본 ON 옵션으로 여백을 깔끔하게 정리합니다.',
-          article_feat_3: '<strong>선택 페이지 추출 및 실행 취소(Undo):</strong> 최대 10단계까지 되돌릴 수 있습니다.',
-          article_feat_4: '<strong>파일명 프리셋:</strong> 오늘 날짜(YYYYMMDD)와 태그를 한 번에 입력합니다.',
-          article_h3_howto: '간단 4단계 사용법',
-          article_step_1: 'PDF 또는 JPG/PNG 파일을 추가합니다.',
-          article_step_2: '정렬 버튼이나 드래그/화살표로 순서를 바꿉니다.',
-          article_step_3: '필요시 90° 회전, 삭제, 추출 페이지를 선택합니다.',
-          article_step_4: '파일명을 입력하고 다운로드한 뒤 모두 지우기로 메모리를 비웁니다.',
-          article_h3_faq: '자주 묻는 질문 (FAQ)',
-          faq_q1: 'Q. 파일이나 페이지 수 제한이 있나요?',
-          faq_a1: 'A. 서버 측 제한은 없으며 기기 메모리 용량까지 처리 가능합니다.',
-          faq_q2: 'Q. 정말 외부로 전송되지 않나요?',
-          faq_a2: 'A. 네, 로컬 pdf-lib로 브라우저 메모리 내에서만 처리하며 초기화 시 임시 URL도 삭제됩니다.',
-          faq_q3: 'Q. 암호화된 PDF도 가능한가요?',
-          faq_a3: 'A. 아니요. 비밀번호를 해제한 후 다시 시도해 주세요.',
-          faq_q4: 'Q. 오프라인 및 모바일에서도 작동하나요?',
-          faq_a4: 'A. 네. iPhone(Safari), Android, PC 브라우저에 최적화되어 있습니다.',
-          privacy_link: '개인정보처리방침',
-          footer_top_link: '맨 위로 이동',
-          footer_disclaimer: '면책 조항: 본 도구는 로컬 브라우저에서 실행되며 데이터 손상 등에 대한 책임을 지지 않습니다.',
-          msg_sel_info: '{sel} / {total} 선택됨',
-          msg_est_size: '예상 크기: {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: '비밀번호가 설정된 PDF는 처리할 수 없습니다. 해제 후 다시 시도하세요.',
-          msg_err_unsupported: '지원하지 않는 형식입니다 (PDF / JPG / PNG만 가능).',
-          msg_err_load: '파일 불러오기 실패: {name}',
-          msg_err_no_pages: '내보낼 페이지가 없습니다.',
-          msg_err_no_selected: '추출할 페이지를 선택하세요.',
-          msg_err_pdflib: 'pdf-lib.min.js를 불러올 수 없습니다. 같은 폴더에 있는지 확인하세요.',
-          msg_toast_cleared: '작업 데이터와 메모리를 모두 지웠습니다',
-          msg_toast_undone: '이전 상태로 되돌렸습니다',
-          msg_toast_copied: 'URL을 복사했습니다',
-          msg_toast_sorted_asc: '파일명 오름차순으로 정렬했습니다',
-          msg_toast_sorted_desc: '파일명 내림차순으로 정렬했습니다',
-          msg_share_title: '빠른 PDF 병합·페이지 정리 v2',
-          msg_share_text: '서버 전송 없는 무료 PDF·이미지 병합 및 페이지 추출 도구'
+          page_title: "빠른 PDF 병합 & 페이지 정리 v2 | 서버 전송 없는 무료 PDF/이미지 병합",
+          app_title: "빠른 PDF 병합・페이지 정리 v2",
+          app_subtitle: "서버 전송 없이 PDF와 이미지(JPG/PNG)를 안전하게 병합하고 페이지 추출",
+          share_btn: "🔗 공유",
+          disclaimer_bar_summary: "⚠ 면책 사항 및 주의사항 (눌러서 확인)",
+          disclaimer_bar_body: "본 도구는 모든 PDF 및 이미지 처리를 브라우저 내부에서 실행합니다. 중요한 청구서나 계약서는 원본 백업 후 이용해 주세요.",
+          trust_banner_text: "🛡 외부 전송 제로(기기 내 완료): 청구서, 영수증, 계약서가 서버로 업로드되지 않습니다.",
+          badge_offline: "오프라인 작동",
+          badge_noreg: "무료・가입 불필요",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. PDF・이미지 파일 추가",
+          drop_title: "여기에 PDF 또는 이미지(JPG / PNG)를 끌어다 놓으세요",
+          drop_sub: "여러 파일 동시 추가 및 혼합 병합 지원 (서버 전송 없음)",
+          btn_select_files: "파일 선택",
+          opt_fit_a4: "이미지를 A4 크기에 자동 맞춤 (가로/세로 자동 판별)",
+          opt_fit_a4_note: "영수증 및 스마트폰 사진의 크기 불균형을 방지합니다",
+          sec_files_title: "2. 불러온 파일 (색상 구분)",
+          btn_sort_asc: "파일명 오름차순↑",
+          btn_sort_desc: "파일명 내림차순↓",
+          btn_clear_all: "전체 초기화",
+          sec_pages_title: "3. 페이지 정렬・회전・삭제・선택 추출",
+          btn_undo: "↩ 실행 취소",
+          btn_sel_all: "전체 선택",
+          btn_sel_odd: "홀수 페이지",
+          btn_sel_even: "짝수 페이지",
+          btn_sel_invert: "선택 반전",
+          btn_rotate_sel: "선택 90° 회전",
+          btn_del_sel: "선택 삭제",
+          sec_output_title: "4. 파일명 설정 및 PDF 다운로드",
+          filename_placeholder: "저장할 파일명 (.pdf 자동 추가)",
+          btn_insert_date: "📅 오늘 날짜 삽입",
+          preset_label: "빠른 태그:",
+          preset_invoice: "_청구서",
+          preset_receipt: "_영수증",
+          preset_contract: "_계약서",
+          preset_estimate: "_견적서",
+          preset_merged: "_병합본",
+          inline_trust_text: "🔒 100% 브라우저 내부에서 처리됩니다 (외부 전송 없음)",
+          btn_merge_all: "📥 전체 페이지 병합 다운로드",
+          btn_extract_sel: "✂ 선택 페이지만 추출 다운로드",
+          progress_processing: "처리 중...",
+          result_done: "PDF 생성 및 다운로드가 완료되었습니다.",
+          btn_clear_after_done: "🗑 작업 데이터 모두 삭제 (보안)",
+          result_disclaimer: "※제출 또는 보관 전 생성된 PDF의 내용과 순서를 반드시 확인하세요.",
+          article_h2: "서버 전송 없는 PDF 병합｜특징 및 사용법",
+          article_intro: "빠른 PDF 병합 v2는 청구서나 영수증 같은 중요 문서를 외부 서버에 업로드하지 않고 브라우저 내에서 안전하게 병합・추출・정렬할 수 있는 무료 도구입니다.",
+          article_h3_features: "v2 주요 기능",
+          article_feat_1: "<strong>파일별 색상 라벨:</strong> 최대 8가지 색상으로 각 페이지의 원본 파일을 쉽게 식별합니다.",
+          article_feat_2: "<strong>PDF + 이미지 혼합 병합 & A4 자동 맞춤:</strong> 영수증 사진을 깔끔하게 A4 비율로 맞춥니다.",
+          article_feat_3: "<strong>선택 페이지 추출 & 실행 취소(Undo):</strong> 원하는 페이지만 저장하고 최대 10회 되돌릴 수 있습니다.",
+          article_feat_4: "<strong>업무용 파일명 프리셋:</strong> 오늘 날짜와 태그를 원탭으로 추가할 수 있습니다.",
+          article_h3_howto: "간단한 4단계 사용법",
+          article_step_1: "PDF 또는 JPG/PNG 이미지를 드롭 영역에 추가합니다.",
+          article_step_2: "이름순 정렬 또는 드래그 앤 드롭으로 순서를 바꿉니다.",
+          article_step_3: "회전, 삭제 또는 추출할 페이지를 선택합니다.",
+          article_step_4: "파일명을 정하고 병합 또는 추출 다운로드를 누릅니다.",
+          article_h3_faq: "자주 묻는 질문 (FAQ)",
+          faq_q1: "Q. 파일 수나 페이지 제한이 있나요?",
+          faq_a1: "A. 서버 제한은 없으며 기기 메모리 한도 내에서 사용 가능합니다.",
+          faq_q2: "Q. 정말 서버로 업로드되지 않나요?",
+          faq_a2: "A. 네, 로컬 pdf-lib 라이브러리를 사용해 기기 내부에서만 처리됩니다.",
+          faq_q3: "Q. 암호화된 PDF도 병합할 수 있나요?",
+          faq_a3: "A. 아니요. 암호를 해제한 후 추가해 주세요.",
+          faq_q4: "Q. 오프라인과 스마트폰에서도 되나요?",
+          faq_a4: "A. 네, 한 번 열면 인터넷 없이도 iPhone Safari 등에서 사용할 수 있습니다.",
+          footer_privacy: "개인정보처리방침",
+          footer_contact: "문의하기",
+          footer_copy: "© 2026 Quick PDF Merger v2 — 모든 처리는 브라우저에서 로컬로 실행됩니다.",
+          footer_disclaimer: "면책 사항: 본 도구는 무료로 제공되며, 사용으로 인한 손해에 대해 개발자는 책임을 지지 않습니다.",
+          sel_info_tpl: "{sel} / {total} 선택됨",
+          est_size_tpl: "예상 크기: {size}",
+          pages_unit: "페이지",
+          img_label: "이미지",
+          err_encrypted: "'{name}' 파일은 암호화되어 있어 불러올 수 없습니다.",
+          err_unsupported: "'{name}' 형식은 지원하지 않습니다 (PDF / JPG / PNG 전용).",
+          err_corrupted: "'{name}' 파일을 읽을 수 없습니다. 손상되었을 수 있습니다.",
+          err_no_lib: "pdf-lib.min.js 파일을 찾을 수 없습니다.",
+          err_no_selection: "1페이지 이상 선택해 주세요.",
+          err_no_pages: "처리할 페이지가 없습니다.",
+          toast_undone: "이전 작업을 되돌렸습니다",
+          toast_cleared: "모든 데이터를 초기화했습니다",
+          toast_sorted_asc: "파일명 오름차순으로 정렬했습니다",
+          toast_sorted_desc: "파일명 내림차순으로 정렬했습니다",
+          toast_copied: "URL을 클립보드에 복사했습니다",
+          toast_shared: "공유 창을 열었습니다",
+          toast_date_added: "오늘 날짜를 삽입했습니다",
+          toast_preset_added: "태그를 추가했습니다",
+          confirm_clear: "불러온 파일과 편집 내용을 모두 삭제하시겠습니까?",
+          btn_title_left: "앞으로 이동",
+          btn_title_right: "뒤로 이동",
+          btn_title_rotate: "90° 회전",
+          btn_title_delete: "삭제"
         },
-es: {
-          page_title: 'Unir y Organizar PDF Rápido v2｜Unir PDF y JPG Gratis Sin Subir',
-          app_title: 'Unir y Organizar PDF Rápido v2',
-          app_subtitle: 'Sin subir al servidor｜Unir PDF y JPG/PNG, extraer páginas offline en navegador',
-          share_btn: '🔗 Compartir',
-          disclaimer_bar_summary: '⚠ Aviso legal y notas importantes (toca para ver)',
-          disclaimer_bar_body: 'Esta herramienta procesa todos los archivos PDF e imágenes localmente en tu navegador. Guarda siempre una copia de seguridad de tus facturas y contratos importantes.',
-          trust_banner_text: '🛡 Cero subidas (100% local): tus facturas, recibos y contratos nunca salen de tu dispositivo.',
-          badge_offline: 'Funciona offline',
-          badge_noreg: 'Sin registro / Gratis',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. Añadir archivos PDF e imágenes',
-          drop_title: 'Suelta archivos PDF o imágenes (JPG / PNG) aquí',
-          drop_sub: 'Admite varios archivos y combinación mixta (sin subir)',
-          btn_select_files: 'Seleccionar archivos',
-          opt_fit_a4: 'Ajustar imágenes a tamaño A4 (orientación automática) con márgenes',
-          opt_fit_a4_note: 'Evita tamaños desiguales en recibos o fotos del móvil',
-          sec_files_title: '2. Archivos cargados (etiqueta de color)',
-          btn_sort_asc: 'Nombre A→Z ↑',
-          btn_sort_desc: 'Nombre Z→A ↓',
-          btn_clear_all: 'Borrar todo',
-          sec_pages_title: '3. Reordenar, rotar, eliminar y extraer páginas',
-          btn_undo: '↩ Deshacer',
-          btn_sel_all: 'Seleccionar todo',
-          btn_sel_odd: 'Impares',
-          btn_sel_even: 'Pares',
-          btn_sel_invert: 'Invertir',
-          btn_rotate_sel: 'Rotar 90°',
-          btn_del_sel: 'Eliminar sel.',
-          sec_output_title: '4. Nombre del archivo y descarga',
-          filename_placeholder: 'Nombre de salida (.pdf automático)',
-          btn_insert_date: '📅 Insertar fecha de hoy',
-          preset_label: 'Añadir rápido:',
-          preset_invoice: '_factura',
-          preset_receipt: '_recibo',
-          preset_contract: '_contrato',
-          preset_estimate: '_presupuesto',
-          preset_merged: '_unido',
-          inline_trust_text: '🔒 Procesado 100% en tu navegador local (cero envío externo)',
-          btn_merge_all: '📥 Unir todas las páginas y descargar',
-          btn_extract_sel: '✂ Extraer solo páginas seleccionadas',
-          progress_processing: 'Procesando...',
-          result_done: 'Tu PDF se ha generado y descargado.',
-          btn_clear_after_done: '🗑 Borrar todos los datos (proteger privacidad)',
-          result_disclaimer: '*Verifica el contenido, diseño y orden antes de enviar o guardar.',
-          article_h2: 'Unir PDF y JPG Gratis Sin Subir｜Características y uso seguro',
-          article_intro: 'Herramienta gratuita para unir PDF e imágenes (JPG/PNG), extraer páginas específicas y rotar 90° directamente en tu navegador sin subir archivos a ningún servidor.',
-          article_h3_features: 'Novedades y mejoras de la v2',
-          article_feat_1: '<strong>Etiquetas de color:</strong> Hasta 8 colores suaves para distinguir el origen de cada página al instante.',
-          article_feat_2: '<strong>PDF + JPG/PNG con ajuste A4 automático:</strong> Activado por defecto para unificar recibos y fotos.',
-          article_feat_3: '<strong>Extracción de páginas y Deshacer (Undo):</strong> Hasta 10 pasos para revertir borrados o cambios.',
-          article_feat_4: '<strong>Etiquetas de nombre rápidas:</strong> Inserta la fecha (YYYYMMDD) y sufijos útiles con un toque.',
-          article_h3_howto: 'Guía rápida en 4 pasos',
-          article_step_1: 'Añade varios PDF o imágenes JPG/PNG.',
-          article_step_2: 'Ordena por nombre o arrastra/usa las flechas para cambiar el orden.',
-          article_step_3: 'Rota 90°, elimina o selecciona las páginas a extraer.',
-          article_step_4: 'Descarga y pulsa Borrar todo para liberar memoria.',
-          article_h3_faq: 'Preguntas frecuentes (FAQ)',
-          faq_q1: 'Q. ¿Hay límite de archivos o páginas?',
-          faq_a1: 'A. No hay límite en el servidor (puedes procesar hasta la capacidad de memoria de tu dispositivo).',
-          faq_q2: 'Q. ¿Realmente no se suben mis archivos?',
-          faq_a2: 'A. Sí. Funciona con pdf-lib local en el navegador y libera las Blob URL al borrar.',
-          faq_q3: 'Q. ¿Puedo unir PDF protegidos con contraseña?',
-          faq_a3: 'A. No. Desbloquea el PDF primero y vuelve a intentarlo.',
-          faq_q4: 'Q. ¿Funciona offline y en móvil?',
-          faq_a4: 'A. Sí. Optimizado para iPhone Safari, Android y ordenadores.',
-          privacy_link: 'Política de privacidad',
-          footer_top_link: 'Volver arriba',
-          footer_disclaimer: 'Aviso: Esta utilidad gratuita se ejecuta localmente. El desarrollador no se responsabiliza de daños o pérdida de datos.',
-          msg_sel_info: '{sel} / {total} sel.',
-          msg_est_size: 'Tamaño est.: {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: 'No se pueden procesar PDF con contraseña. Desbloquéalo e inténtalo de nuevo.',
-          msg_err_unsupported: 'Formato no compatible (solo PDF / JPG / PNG).',
-          msg_err_load: 'Error al cargar: {name}',
-          msg_err_no_pages: 'No hay páginas para exportar.',
-          msg_err_no_selected: 'Selecciona al menos una página para extraer.',
-          msg_err_pdflib: 'No se pudo cargar pdf-lib.min.js.',
-          msg_toast_cleared: 'Todos los datos y memoria han sido borrados',
-          msg_toast_undone: 'Acción anterior revertida',
-          msg_toast_copied: 'URL copiada al portapapeles',
-          msg_toast_sorted_asc: 'Ordenado por nombre (A→Z)',
-          msg_toast_sorted_desc: 'Ordenado por nombre (Z→A)',
-          msg_share_title: 'Unir y Organizar PDF Rápido v2',
-          msg_share_text: 'Herramienta gratuita sin subidas para unir PDF y JPG y extraer páginas offline.'
+        es: {
+          page_title: "Unir PDF Rápido v2 | Combinador PDF e Imágenes Gratis y Local",
+          app_title: "Unir PDF Rápido v2",
+          app_subtitle: "Combina PDF e imágenes (JPG/PNG) localmente sin subir archivos y extrae páginas",
+          share_btn: "🔗 Compartir",
+          disclaimer_bar_summary: "⚠ Aviso legal y exención (Tocar para ver)",
+          disclaimer_bar_body: "Todo el procesamiento ocurre dentro de tu navegador. Guarda copias de seguridad de documentos importantes antes de usar esta herramienta.",
+          trust_banner_text: "🛡 Cero subidas (100% local): Facturas, recibos y contratos nunca salen de tu dispositivo.",
+          badge_offline: "Sin conexión",
+          badge_noreg: "Gratis sin registro",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. Añadir archivos PDF o imágenes",
+          drop_title: "Arrastra aquí archivos PDF o imágenes (JPG / PNG)",
+          drop_sub: "Admite múltiples archivos y combinación mixta sin subirlos",
+          btn_select_files: "Seleccionar archivos",
+          opt_fit_a4: "Ajustar imágenes a tamaño A4 automáticamente",
+          opt_fit_a4_note: "Unifica el tamaño de recibos y fotos del móvil",
+          sec_files_title: "2. Archivos cargados (Etiquetas de color)",
+          btn_sort_asc: "Nombre A→Z↑",
+          btn_sort_desc: "Nombre Z→A↓",
+          btn_clear_all: "Limpiar todo",
+          sec_pages_title: "3. Ordenar, rotar, eliminar y extraer páginas",
+          btn_undo: "↩ Deshacer",
+          btn_sel_all: "Todo",
+          btn_sel_odd: "Impares",
+          btn_sel_even: "Pares",
+          btn_sel_invert: "Invertir",
+          btn_rotate_sel: "Rotar 90°",
+          btn_del_sel: "Eliminar sel.",
+          sec_output_title: "4. Nombre de archivo y descarga",
+          filename_placeholder: "Nombre de salida (.pdf automático)",
+          btn_insert_date: "📅 Insertar fecha",
+          preset_label: "Etiquetas:",
+          preset_invoice: "_Factura",
+          preset_receipt: "_Recibo",
+          preset_contract: "_Contrato",
+          preset_estimate: "_Presupuesto",
+          preset_merged: "_Unido",
+          inline_trust_text: "🔒 Procesado 100% en tu navegador (Cero subidas)",
+          btn_merge_all: "📥 Unir todo y descargar",
+          btn_extract_sel: "✂ Extraer solo seleccionadas",
+          progress_processing: "Procesando...",
+          result_done: "PDF generado y descargado correctamente.",
+          btn_clear_after_done: "🗑 Borrar datos de la memoria",
+          result_disclaimer: "*Verifica el contenido y orden antes de enviar o guardar el PDF.",
+          article_h2: "Unir PDF sin subir al servidor | Características y uso",
+          article_intro: "Unir PDF Rápido v2 es una herramienta gratuita que procesa documentos PDF e imágenes JPG/PNG directamente en tu navegador, ideal para facturas y recibos.",
+          article_h3_features: "Novedades de v2",
+          article_feat_1: "<strong>Colores por archivo:</strong> Hasta 8 colores para identificar el origen de cada página.",
+          article_feat_2: "<strong>Mezcla PDF + imágenes con ajuste A4:</strong> Mantiene márgenes uniformes.",
+          article_feat_3: "<strong>Extracción selectiva y Deshacer:</strong> Hasta 10 pasos para revertir cambios.",
+          article_feat_4: "<strong>Etiquetas rápidas:</strong> Inserta la fecha actual o categorías en un clic.",
+          article_h3_howto: "Cómo usarlo en 4 pasos",
+          article_step_1: "Añade varios archivos PDF o imágenes JPG/PNG.",
+          article_step_2: "Ordena por nombre o arrastra las tarjetas.",
+          article_step_3: "Rota, elimina o selecciona páginas específicas.",
+          article_step_4: "Escribe el nombre y descarga el PDF unido o extraído.",
+          article_h3_faq: "Preguntas frecuentes (FAQ)",
+          faq_q1: "Q. ¿Hay límite de páginas?",
+          faq_a1: "A. No hay límites del servidor, solo depende de la memoria de tu equipo.",
+          faq_q2: "Q. ¿Se suben archivos a internet?",
+          faq_a2: "A. No, todo corre en memoria local con pdf-lib.",
+          faq_q3: "Q. ¿Admite PDF con contraseña?",
+          faq_a3: "A. No, primero debes quitar la protección.",
+          faq_q4: "Q. ¿Funciona en móvil y offline?",
+          faq_a4: "A. Sí, funciona sin internet en iPhone Safari, Android y PC.",
+          footer_privacy: "Privacidad",
+          footer_contact: "Contacto",
+          footer_copy: "© 2026 Quick PDF Merger v2 — Procesamiento local en navegador.",
+          footer_disclaimer: "Aviso: Herramienta gratuita sin garantías; el desarrollador no se responsabiliza por posibles daños.",
+          sel_info_tpl: "{sel} / {total} sel.",
+          est_size_tpl: "Tamaño est.: {size}",
+          pages_unit: "págs",
+          img_label: "IMG",
+          err_encrypted: "'{name}' está protegido con contraseña y no se puede leer.",
+          err_unsupported: "'{name}' no es compatible (solo PDF / JPG / PNG).",
+          err_corrupted: "Error al leer '{name}'. El archivo puede estar dañado.",
+          err_no_lib: "No se encontró pdf-lib.min.js.",
+          err_no_selection: "Selecciona al menos una página.",
+          err_no_pages: "No hay páginas para procesar.",
+          toast_undone: "Acción deshecha",
+          toast_cleared: "Datos eliminados de la memoria",
+          toast_sorted_asc: "Ordenado A→Z",
+          toast_sorted_desc: "Ordenado Z→A",
+          toast_copied: "URL copiada al portapapeles",
+          toast_shared: "Ventana de compartir abierta",
+          toast_date_added: "Fecha insertada",
+          toast_preset_added: "Etiqueta añadida",
+          confirm_clear: "¿Borrar todos los archivos cargados y cambios?",
+          btn_title_left: "Mover izquierda",
+          btn_title_right: "Mover derecha",
+          btn_title_rotate: "Rotar 90°",
+          btn_title_delete: "Eliminar"
         },
         pt: {
-          page_title: 'Juntar e Organizar PDF Rápido v2｜Juntar PDF e JPG Grátis Sem Upload',
-          app_title: 'Juntar e Organizar PDF Rápido v2',
-          app_subtitle: 'Sem envio ao servidor｜Juntar PDF e JPG/PNG, extrair páginas offline no navegador',
-          share_btn: '🔗 Compartilhar',
-          disclaimer_bar_summary: '⚠ Aviso legal e observações (toque para ver)',
-          disclaimer_bar_body: 'Esta ferramenta processa todos os PDFs e imagens localmente no navegador. Mantenha sempre backup dos arquivos originais importantes.',
-          trust_banner_text: '🛡 Zero upload (100% local): faturas, recibos e contratos nunca saem do seu dispositivo.',
-          badge_offline: 'Funciona offline',
-          badge_noreg: 'Sem cadastro / Grátis',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. Adicionar arquivos PDF e imagens',
-          drop_title: 'Solte arquivos PDF ou imagens (JPG / PNG) aqui',
-          drop_sub: 'Suporta vários arquivos e combinação mista (sem upload)',
-          btn_select_files: 'Selecionar arquivos',
-          opt_fit_a4: 'Ajustar imagens ao tamanho A4 (orientação automática) com margens',
-          opt_fit_a4_note: 'Evita tamanhos desiguais de recibos ou fotos do celular',
-          sec_files_title: '2. Arquivos carregados (cor identificada)',
-          btn_sort_asc: 'Nome A→Z ↑',
-          btn_sort_desc: 'Nome Z→A ↓',
-          btn_clear_all: 'Limpar tudo',
-          sec_pages_title: '3. Reordenar, girar, excluir e extrair páginas',
-          btn_undo: '↩ Desfazer',
-          btn_sel_all: 'Selecionar tudo',
-          btn_sel_odd: 'Ímpares',
-          btn_sel_even: 'Pares',
-          btn_sel_invert: 'Inverter',
-          btn_rotate_sel: 'Girar 90°',
-          btn_del_sel: 'Excluir sel.',
-          sec_output_title: '4. Nome do arquivo e download',
-          filename_placeholder: 'Nome do arquivo (.pdf automático)',
-          btn_insert_date: '📅 Inserir data de hoje',
-          preset_label: 'Adicionar rápido:',
-          preset_invoice: '_fatura',
-          preset_receipt: '_recibo',
-          preset_contract: '_contrato',
-          preset_estimate: '_orcamento',
-          preset_merged: '_juntado',
-          inline_trust_text: '🔒 100% processado localmente no navegador (zero envio externo)',
-          btn_merge_all: '📥 Juntar todas as páginas e baixar',
-          btn_extract_sel: '✂ Extrair apenas páginas selecionadas',
-          progress_processing: 'Processando...',
-          result_done: 'Seu PDF foi gerado e baixado.',
-          btn_clear_after_done: '🗑 Limpar todos os dados (privacidade)',
-          result_disclaimer: '*Verifique o conteúdo e a ordem das páginas antes de enviar ou salvar.',
-          article_h2: 'Juntar PDF e JPG Grátis Sem Upload｜Recursos e como usar',
-          article_intro: 'Ferramenta gratuita para juntar PDFs e imagens (JPG/PNG), extrair páginas e girar 90° totalmente no navegador, sem cadastro e sem enviar arquivos.',
-          article_h3_features: 'Novidades da v2',
-          article_feat_1: '<strong>Cores por arquivo:</strong> Até 8 cores suaves para identificar a origem de cada página.',
-          article_feat_2: '<strong>PDF + JPG/PNG com ajuste A4:</strong> Ativado por padrão para padronizar recibos e fotos.',
-          article_feat_3: '<strong>Extrair seleção e Desfazer (Undo):</strong> Até 10 passos para recuperar ações.',
-          article_feat_4: '<strong>Tags de nome:</strong> Insira a data (YYYYMMDD) e sufixos em um toque.',
-          article_h3_howto: 'Como usar em 4 passos',
-          article_step_1: 'Adicione vários PDFs ou imagens JPG/PNG.',
-          article_step_2: 'Ordene por nome ou use arrastar e soltar / setas.',
-          article_step_3: 'Gire 90°, exclua ou marque as páginas para extrair.',
-          article_step_4: 'Baixe o PDF e clique em Limpar tudo para liberar memória.',
-          article_h3_faq: 'Perguntas frequentes (FAQ)',
-          faq_q1: 'Q. Existe limite de arquivos ou páginas?',
-          faq_a1: 'A. Não há limite no servidor (processa até o limite da memória do seu dispositivo).',
-          faq_q2: 'Q. Meus arquivos realmente não são enviados?',
-          faq_a2: 'A. Sim. Usa pdf-lib local no navegador e libera Blob URLs ao limpar.',
-          faq_q3: 'Q. Posso juntar PDF com senha?',
-          faq_a3: 'A. Não. Remova a senha antes e tente novamente.',
-          faq_q4: 'Q. Funciona offline e no celular?',
-          faq_a4: 'A. Sim. Otimizado para iPhone Safari, Android e PC.',
-          privacy_link: 'Política de privacidade',
-          footer_top_link: 'Voltar ao topo',
-          footer_disclaimer: 'Aviso: Utilitário gratuito local. O desenvolvedor não se responsabiliza por perdas ou danos.',
-          msg_sel_info: '{sel} / {total} sel.',
-          msg_est_size: 'Tamanho est.: {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: 'PDFs protegidos por senha não podem ser processados. Desbloqueie e tente novamente.',
-          msg_err_unsupported: 'Formato não suportado (apenas PDF / JPG / PNG).',
-          msg_err_load: 'Falha ao carregar: {name}',
-          msg_err_no_pages: 'Nenhuma página para exportar.',
-          msg_err_no_selected: 'Selecione ao menos uma página para extrair.',
-          msg_err_pdflib: 'Falha ao carregar pdf-lib.min.js.',
-          msg_toast_cleared: 'Todos os dados e memória foram limpos',
-          msg_toast_undone: 'Ação anterior desfeita',
-          msg_toast_copied: 'URL copiada',
-          msg_toast_sorted_asc: 'Ordenado por nome (A→Z)',
-          msg_toast_sorted_desc: 'Ordenado por nome (Z→A)',
-          msg_share_title: 'Juntar e Organizar PDF Rápido v2',
-          msg_share_text: 'Ferramenta gratuita offline para juntar PDF e JPG sem upload.'
+          page_title: "Mesclar PDF Rápido v2 | Juntar PDF e Imagens Grátis e Local",
+          app_title: "Mesclar PDF Rápido v2",
+          app_subtitle: "Junte PDF e imagens (JPG/PNG) localmente sem enviar arquivos e extraia páginas",
+          share_btn: "🔗 Compartilhar",
+          disclaimer_bar_summary: "⚠ Aviso legal (Toque para abrir)",
+          disclaimer_bar_body: "Todo processamento ocorre no seu navegador. Faça backup de documentos importantes antes de usar.",
+          trust_banner_text: "🛡 Zero envio externo (100% local): Seus documentos nunca saem do dispositivo.",
+          badge_offline: "Funciona offline",
+          badge_noreg: "Grátis sem cadastro",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. Adicionar PDF ou Imagens",
+          drop_title: "Solte PDFs ou imagens (JPG / PNG) aqui",
+          drop_sub: "Vários arquivos e mistura de PDF/imagem sem upload",
+          btn_select_files: "Selecionar arquivos",
+          opt_fit_a4: "Ajustar imagens para A4 automaticamente",
+          opt_fit_a4_note: "Padroniza tamanhos de recibos e fotos",
+          sec_files_title: "2. Arquivos carregados (Cores)",
+          btn_sort_asc: "Nome A→Z↑",
+          btn_sort_desc: "Nome Z→A↓",
+          btn_clear_all: "Limpar tudo",
+          sec_pages_title: "3. Ordenar, girar, excluir e extrair",
+          btn_undo: "↩ Desfazer",
+          btn_sel_all: "Todos",
+          btn_sel_odd: "Ímpares",
+          btn_sel_even: "Pares",
+          btn_sel_invert: "Inverter",
+          btn_rotate_sel: "Girar 90°",
+          btn_del_sel: "Excluir sel.",
+          sec_output_title: "4. Nome do arquivo e download",
+          filename_placeholder: "Nome do arquivo (.pdf automático)",
+          btn_insert_date: "📅 Inserir data",
+          preset_label: "Tags:",
+          preset_invoice: "_Fatura",
+          preset_receipt: "_Recibo",
+          preset_contract: "_Contrato",
+          preset_estimate: "_Orcamento",
+          preset_merged: "_Mesclado",
+          inline_trust_text: "🔒 100% processado no navegador (Zero upload)",
+          btn_merge_all: "📥 Mesclar tudo e baixar",
+          btn_extract_sel: "✂ Extrair apenas selecionadas",
+          progress_processing: "Processando...",
+          result_done: "PDF gerado e baixado com sucesso.",
+          btn_clear_after_done: "🗑 Limpar dados da memória",
+          result_disclaimer: "*Confira o resultado antes de enviar ou arquivar.",
+          article_h2: "Mesclar PDF sem enviar ao servidor | Recursos e como usar",
+          article_intro: "Mesclar PDF Rápido v2 combina PDFs e imagens JPG/PNG totalmente offline no navegador, com total privacidade.",
+          article_h3_features: "Destaques da v2",
+          article_feat_1: "<strong>Cores por arquivo:</strong> Até 8 cores para identificação rápida.",
+          article_feat_2: "<strong>PDF + Imagens com ajuste A4:</strong> Margens limpas automaticamente.",
+          article_feat_3: "<strong>Extração seletiva e Desfazer:</strong> Até 10 passos de desfazer.",
+          article_feat_4: "<strong>Tags rápidas:</strong> Data e categorias em um clique.",
+          article_h3_howto: "4 passos simples",
+          article_step_1: "Adicione PDFs ou imagens JPG/PNG.",
+          article_step_2: "Ordene por nome ou arraste as páginas.",
+          article_step_3: "Gire, exclua ou selecione páginas.",
+          article_step_4: "Defina o nome e baixe o arquivo.",
+          article_h3_faq: "Perguntas frequentes (FAQ)",
+          faq_q1: "Q. Há limite de páginas?",
+          faq_a1: "A. Não há limite no servidor, apenas a memória do seu dispositivo.",
+          faq_q2: "Q. Os arquivos são enviados?",
+          faq_a2: "A. Não, tudo roda localmente via pdf-lib.",
+          faq_q3: "Q. Aceita PDF com senha?",
+          faq_a3: "A. Não, remova a senha antes.",
+          faq_q4: "Q. Funciona offline e no celular?",
+          faq_a4: "A. Sim, funciona sem internet no iPhone, Android e PC.",
+          footer_privacy: "Privacidade",
+          footer_contact: "Contato",
+          footer_copy: "© 2026 Quick PDF Merger v2 — Processamento local.",
+          footer_disclaimer: "Aviso: Ferramenta gratuita sem garantias.",
+          sel_info_tpl: "{sel} / {total} sel.",
+          est_size_tpl: "Tam. est.: {size}",
+          pages_unit: "págs",
+          img_label: "IMG",
+          err_encrypted: "'{name}' possui senha e não pode ser lido.",
+          err_unsupported: "'{name}' não suportado (apenas PDF / JPG / PNG).",
+          err_corrupted: "Falha ao ler '{name}'.",
+          err_no_lib: "pdf-lib.min.js não encontrado.",
+          err_no_selection: "Selecione ao menos uma página.",
+          err_no_pages: "Nenhuma página disponível.",
+          toast_undone: "Ação desfeita",
+          toast_cleared: "Dados limpos da memória",
+          toast_sorted_asc: "Ordenado A→Z",
+          toast_sorted_desc: "Ordenado Z→A",
+          toast_copied: "URL copiada",
+          toast_shared: "Compartilhamento aberto",
+          toast_date_added: "Data inserida",
+          toast_preset_added: "Tag adicionada",
+          confirm_clear: "Limpar todos os arquivos carregados?",
+          btn_title_left: "Mover esquerda",
+          btn_title_right: "Mover direita",
+          btn_title_rotate: "Girar 90°",
+          btn_title_delete: "Excluir"
         },
         fr: {
-          page_title: 'Fusionner & Organiser PDF v2｜Fusionner PDF et JPG Gratuit Sans Upload',
-          app_title: 'Fusionner & Organiser PDF v2',
-          app_subtitle: 'Sans envoi serveur｜Fusionner PDF & JPG/PNG, extraire des pages hors ligne',
-          share_btn: '🔗 Partager',
-          disclaimer_bar_summary: '⚠ Mentions légales et notes (appuyer pour voir)',
-          disclaimer_bar_body: 'Tous les fichiers PDF et images sont traités localement dans votre navigateur. Conservez toujours une sauvegarde de vos documents importants.',
-          trust_banner_text: '🛡 Zéro envoi (100% local) : factures, reçus et contrats ne quittent jamais votre appareil.',
-          badge_offline: 'Hors ligne',
-          badge_noreg: 'Sans inscription / Gratuit',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. Ajouter des fichiers PDF et images',
-          drop_title: 'Déposez vos PDF ou images (JPG / PNG) ici',
-          drop_sub: 'Ajout multiple et fusion mixte pris en charge (sans envoi)',
-          btn_select_files: 'Choisir des fichiers',
-          opt_fit_a4: 'Ajuster les images au format A4 (orientation auto) avec marges',
-          opt_fit_a4_note: 'Évite les différences de taille des reçus ou photos',
-          sec_files_title: '2. Fichiers chargés (code couleur)',
-          btn_sort_asc: 'Nom A→Z ↑',
-          btn_sort_desc: 'Nom Z→A ↓',
-          btn_clear_all: 'Tout effacer',
-          sec_pages_title: '3. Réorganiser, pivoter, supprimer et extraire',
-          btn_undo: '↩ Annuler',
-          btn_sel_all: 'Tout sélect.',
-          btn_sel_odd: 'Impaires',
-          btn_sel_even: 'Paires',
-          btn_sel_invert: 'Inverser',
-          btn_rotate_sel: 'Pivoter 90°',
-          btn_del_sel: 'Supprimer sél.',
-          sec_output_title: '4. Nom du fichier et téléchargement',
-          filename_placeholder: 'Nom du fichier (.pdf automatique)',
-          btn_insert_date: '📅 Date du jour',
-          preset_label: 'Ajout rapide :',
-          preset_invoice: '_facture',
-          preset_receipt: '_recu',
-          preset_contract: '_contrat',
-          preset_estimate: '_devis',
-          preset_merged: '_fusionne',
-          inline_trust_text: '🔒 100% traité dans votre navigateur local (zéro envoi externe)',
-          btn_merge_all: '📥 Fusionner tout et télécharger',
-          btn_extract_sel: '✂ Extraire les pages sélectionnées',
-          progress_processing: 'Traitement...',
-          result_done: 'Votre PDF a été généré et téléchargé.',
-          btn_clear_after_done: '🗑 Tout effacer (confidentialité)',
-          result_disclaimer: '*Vérifiez le contenu et l’ordre des pages avant envoi ou archivage.',
-          article_h2: 'Fusionner PDF et JPG Gratuit Sans Upload｜Fonctionnalités et guide',
-          article_intro: 'Outil gratuit pour fusionner PDF et images (JPG/PNG), extraire des pages et pivoter à 90° directement dans votre navigateur sans inscription.',
-          article_h3_features: 'Nouveautés v2',
-          article_feat_1: '<strong>Code couleur par fichier :</strong> Jusqu’à 8 couleurs pour repérer chaque document.',
-          article_feat_2: '<strong>Mix PDF + JPG/PNG et format A4 auto :</strong> Activé par défaut pour des marges propres.',
-          article_feat_3: '<strong>Extraction et Annuler (Undo) :</strong> Jusqu’à 10 étapes d’historique.',
-          article_feat_4: '<strong>Préréglages de nom :</strong> Ajoutez la date (YYYYMMDD) et des tags en un clic.',
-          article_h3_howto: 'Guide en 4 étapes',
-          article_step_1: 'Ajoutez plusieurs PDF ou images JPG/PNG.',
-          article_step_2: 'Triez par nom ou déplacez les pages avec les flèches / glisser-déposer.',
-          article_step_3: 'Pivotez à 90°, supprimez ou cochez les pages à extraire.',
-          article_step_4: 'Téléchargez puis effacez tout pour libérer la mémoire.',
-          article_h3_faq: 'Questions fréquentes (FAQ)',
-          faq_q1: 'Q. Y a-t-il une limite de fichiers ou pages ?',
-          faq_a1: 'A. Aucune limite côté serveur (limité uniquement par la mémoire de votre appareil).',
-          faq_q2: 'Q. Mes fichiers sont-ils vraiment jamais envoyés ?',
-          faq_a2: 'A. Oui, tout passe par pdf-lib en local et les Blob URL sont révoquées lors du nettoyage.',
-          faq_q3: 'Q. Les PDF protégés par mot de passe fonctionnent-ils ?',
-          faq_a3: 'A. Non. Déverrouillez le PDF avant de réessayer.',
-          faq_q4: 'Q. Fonctionne-t-il hors ligne et sur mobile ?',
-          faq_a4: 'A. Oui, compatible iPhone Safari, Android et PC.',
-          privacy_link: 'Politique de confidentialité',
-          footer_top_link: 'Haut de page',
-          footer_disclaimer: 'Avertissement : Outil local gratuit sans garantie de responsabilité en cas de perte de données.',
-          msg_sel_info: '{sel} / {total} sél.',
-          msg_est_size: 'Taille est. : {size}',
-          msg_pages_unit: '{n}P',
-          msg_err_encrypted: 'Les PDF protégés par mot de passe ne peuvent pas être traités. Déverrouillez-le d’abord.',
-          msg_err_unsupported: 'Format non pris en charge (PDF / JPG / PNG uniquement).',
-          msg_err_load: 'Échec du chargement : {name}',
-          msg_err_no_pages: 'Aucune page à exporter.',
-          msg_err_no_selected: 'Sélectionnez au moins une page à extraire.',
-          msg_err_pdflib: 'Impossible de charger pdf-lib.min.js.',
-          msg_toast_cleared: 'Toutes les données et la mémoire ont été effacées',
-          msg_toast_undone: 'Action précédente annulée',
-          msg_toast_copied: 'URL copiée',
-          msg_toast_sorted_asc: 'Trié par nom (A→Z)',
-          msg_toast_sorted_desc: 'Trié par nom (Z→A)',
-          msg_share_title: 'Fusionner & Organiser PDF v2',
-          msg_share_text: 'Outil gratuit hors ligne pour fusionner PDF & JPG sans upload.'
+          page_title: "Fusion PDF Rapide v2 | Combiner PDF et Images Gratuitement en Local",
+          app_title: "Fusion PDF Rapide v2",
+          app_subtitle: "Fusionnez PDF et images (JPG/PNG) sans envoi serveur et extrayez vos pages",
+          share_btn: "🔗 Partager",
+          disclaimer_bar_summary: "⚠ Mentions et avertissement (Appuyer)",
+          disclaimer_bar_body: "Tout le traitement s'effectue localement dans votre navigateur. Conservez une sauvegarde de vos originaux.",
+          trust_banner_text: "🛡 Zéro envoi externe (100% local) : Vos documents restent sur votre appareil.",
+          badge_offline: "Hors ligne",
+          badge_noreg: "Gratuit sans compte",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. Ajouter des PDF ou images",
+          drop_title: "Déposez vos PDF ou images (JPG / PNG) ici",
+          drop_sub: "Fusion multiple PDF/images sans mise en ligne",
+          btn_select_files: "Choisir des fichiers",
+          opt_fit_a4: "Ajuster automatiquement les images au format A4",
+          opt_fit_a4_note: "Uniformise les reçus et photos mobiles",
+          sec_files_title: "2. Fichiers chargés (Couleurs)",
+          btn_sort_asc: "Nom A→Z↑",
+          btn_sort_desc: "Nom Z→A↓",
+          btn_clear_all: "Tout effacer",
+          sec_pages_title: "3. Réorganiser, pivoter, supprimer et extraire",
+          btn_undo: "↩ Annuler",
+          btn_sel_all: "Tout",
+          btn_sel_odd: "Impaires",
+          btn_sel_even: "Paires",
+          btn_sel_invert: "Inverser",
+          btn_rotate_sel: "Pivoter 90°",
+          btn_del_sel: "Supprimer sél.",
+          sec_output_title: "4. Nom du fichier et téléchargement",
+          filename_placeholder: "Nom de sortie (.pdf auto)",
+          btn_insert_date: "📅 Insérer la date",
+          preset_label: "Tags :",
+          preset_invoice: "_Facture",
+          preset_receipt: "_Recu",
+          preset_contract: "_Contrat",
+          preset_estimate: "_Devis",
+          preset_merged: "_Fusionne",
+          inline_trust_text: "🔒 Traité à 100% dans le navigateur (Zéro upload)",
+          btn_merge_all: "📥 Tout fusionner et télécharger",
+          btn_extract_sel: "✂ Extraire les pages choisies",
+          progress_processing: "Traitement...",
+          result_done: "PDF généré et téléchargé.",
+          btn_clear_after_done: "🗑 Effacer les données (Confidentialité)",
+          result_disclaimer: "*Vérifiez le résultat avant envoi ou archivage.",
+          article_h2: "Fusionner des PDF sans serveur | Guide et avantages",
+          article_intro: "Fusion PDF Rapide v2 réunit vos PDF et images JPG/PNG directement dans le navigateur, sans transfert de données.",
+          article_h3_features: "Points forts v2",
+          article_feat_1: "<strong>Couleurs par fichier :</strong> Jusqu'à 8 couleurs pour identifier chaque page.",
+          article_feat_2: "<strong>Mix PDF + images A4 :</strong> Marges propres automatiquement.",
+          article_feat_3: "<strong>Extraction et Annulation :</strong> Jusqu'à 10 annulations.",
+          article_feat_4: "<strong>Tags rapides :</strong> Date du jour et labels en un clic.",
+          article_h3_howto: "4 étapes simples",
+          article_step_1: "Ajoutez vos PDF ou images JPG/PNG.",
+          article_step_2: "Triez par nom ou glissez-déposez les cartes.",
+          article_step_3: "Pivotez, supprimez ou sélectionnez des pages.",
+          article_step_4: "Nommez le fichier et téléchargez.",
+          article_h3_faq: "FAQ",
+          faq_q1: "Q. Y a-t-il une limite de pages ?",
+          faq_a1: "A. Aucune limite serveur, seule la mémoire locale compte.",
+          faq_q2: "Q. Les fichiers sont-ils envoyés ?",
+          faq_a2: "A. Non, tout est traité localement avec pdf-lib.",
+          faq_q3: "Q. Les PDF protégés sont-ils acceptés ?",
+          faq_a3: "A. Non, retirez le mot de passe avant.",
+          faq_q4: "Q. Fonctionne-t-il hors ligne ?",
+          faq_a4: "A. Oui, sur iPhone Safari, Android et PC.",
+          footer_privacy: "Confidentialité",
+          footer_contact: "Contact",
+          footer_copy: "© 2026 Quick PDF Merger v2 — Traitement local.",
+          footer_disclaimer: "Avertissement : Outil gratuit fourni sans garantie.",
+          sel_info_tpl: "{sel} / {total} sél.",
+          est_size_tpl: "Taille est. : {size}",
+          pages_unit: "pages",
+          img_label: "IMG",
+          err_encrypted: "'{name}' est protégé par mot de passe.",
+          err_unsupported: "'{name}' non pris en charge (PDF / JPG / PNG).",
+          err_corrupted: "Impossible de lire '{name}'.",
+          err_no_lib: "pdf-lib.min.js introuvable.",
+          err_no_selection: "Sélectionnez au moins une page.",
+          err_no_pages: "Aucune page à traiter.",
+          toast_undone: "Action annulée",
+          toast_cleared: "Données effacées",
+          toast_sorted_asc: "Trié A→Z",
+          toast_sorted_desc: "Trié Z→A",
+          toast_copied: "URL copiée",
+          toast_shared: "Partage ouvert",
+          toast_date_added: "Date insérée",
+          toast_preset_added: "Tag ajouté",
+          confirm_clear: "Effacer tous les fichiers chargés ?",
+          btn_title_left: "Déplacer à gauche",
+          btn_title_right: "Déplacer à droite",
+          btn_title_rotate: "Pivoter 90°",
+          btn_title_delete: "Supprimer"
         },
         de: {
-          page_title: 'Schnell PDF Zusammenfügen v2｜PDF & JPG Kostenlos Ohne Upload',
-          app_title: 'Schnell PDF Zusammenfügen v2',
-          app_subtitle: 'Kein Server-Upload｜PDF & JPG/PNG mischen, Seiten offline im Browser extrahieren',
-          share_btn: '🔗 Teilen',
-          disclaimer_bar_summary: '⚠ Haftungsausschluss & Hinweise (tippen zum Öffnen)',
-          disclaimer_bar_body: 'Alle PDF- und Bilddateien werden lokal im Browser verarbeitet. Bitte sichern Sie wichtige Rechnungen und Verträge vorab.',
-          trust_banner_text: '🛡 Null Upload (100% lokal): Rechnungen, Belege und Verträge verlassen Ihr Gerät nicht.',
-          badge_offline: 'Offline nutzbar',
-          badge_noreg: 'Ohne Anmeldung / Gratis',
-          badge_local: 'PDF + JPG/PNG',
-          sec_upload_title: '1. PDF- & Bilddateien hinzufügen',
-          drop_title: 'PDF- oder Bilddateien (JPG / PNG) hier ablegen',
-          drop_sub: 'Mehrere Dateien und gemischtes Zusammenfügen (ohne Upload)',
-          btn_select_files: 'Dateien auswählen',
-          opt_fit_a4: 'Bilder an A4-Format (auto Ausrichtung) mit Rand anpassen',
-          opt_fit_a4_note: 'Verhindert unterschiedliche Größen bei Belegen oder Fotos',
-          sec_files_title: '2. Geladene Dateien (Farbmarkierung)',
-          btn_sort_asc: 'Name A→Z ↑',
-          btn_sort_desc: 'Name Z→A ↓',
-          btn_clear_all: 'Alles leeren',
-          sec_pages_title: '3. Seiten sortieren, drehen, löschen & extrahieren',
-          btn_undo: '↩ Rückgängig',
-          btn_sel_all: 'Alle wählen',
-          btn_sel_odd: 'Ungerade',
-          btn_sel_even: 'Gerade',
-          btn_sel_invert: 'Umkehren',
-          btn_rotate_sel: '90° drehen',
-          btn_del_sel: 'Auswahl löschen',
-          sec_output_title: '4. Dateiname & Download',
-          filename_placeholder: 'Dateiname (.pdf automatisch)',
-          btn_insert_date: '📅 Heutiges Datum',
-          preset_label: 'Schnell anfügen:',
-          preset_invoice: '_rechnung',
-          preset_receipt: '_beleg',
-          preset_contract: '_vertrag',
-          preset_estimate: '_angebot',
-          preset_merged: '_zusammen',
-          inline_trust_text: '🔒 100% lokal im Browser verarbeitet (null Datenübertragung)',
-          btn_merge_all: '📥 Alle Seiten zusammenfügen & laden',
-          btn_extract_sel: '✂ Nur ausgewählte Seiten extrahieren',
-          progress_processing: 'Verarbeitung...',
-          result_done: 'Ihr PDF wurde erstellt und heruntergeladen.',
-          btn_clear_after_done: '🗑 Alle Daten löschen (Datenschutz)',
-          result_disclaimer: '*Bitte prüfen Sie Inhalt und Reihenfolge vor dem Versand.',
-          article_h2: 'PDF & JPG Kostenlos Ohne Upload｜Funktionen & Anleitung',
-          article_intro: 'Kostenloses Browser-Tool zum sicheren Zusammenfügen von PDF und Bildern (JPG/PNG), Extrahieren einzelner Seiten und Drehen um 90° ohne Registrierung.',
-          article_h3_features: 'Neu in v2',
-          article_feat_1: '<strong>Farbmarkierung pro Datei:</strong> Bis zu 8 dezente Farben für sofortige Übersicht.',
-          article_feat_2: '<strong>PDF + JPG/PNG mit A4-Auto-Fit:</strong> Standardmäßig aktiv für saubere Ränder.',
-          article_feat_3: '<strong>Seiten extrahieren & Rückgängig (Undo):</strong> Bis zu 10 Schritte zurücksetzbar.',
-          article_feat_4: '<strong>Dateinamen-Tags:</strong> Datum (YYYYMMDD) und Suffixe per Tipp einfügen.',
-          article_h3_howto: 'Einfache 4-Schritt-Anleitung',
-          article_step_1: 'Mehrere PDF- oder JPG/PNG-Dateien hinzufügen.',
-          article_step_2: 'Nach Namen sortieren oder Seiten per Drag & Drop / Pfeilen ordnen.',
-          article_step_3: 'Seiten 90° drehen, löschen oder zum Extrahieren auswählen.',
-          article_step_4: 'Herunterladen und anschließend Alles leeren klicken.',
-          article_h3_faq: 'Häufige Fragen (FAQ)',
-          faq_q1: 'Q. Gibt es ein Datei- oder Seitenlimit?',
-          faq_a1: 'A. Kein Server-Limit (abhängig vom Arbeitsspeicher Ihres Geräts).',
-          faq_q2: 'Q. Werden meine Dateien wirklich nicht hochgeladen?',
-          faq_a2: 'A. Ja. Lokales pdf-lib im Browser; Blob-URLs werden beim Löschen sofort freigegeben.',
-          faq_q3: 'Q. Funktionieren passwortgeschützte PDFs?',
-          faq_a3: 'A. Nein. Bitte entfernen Sie das Passwort zuerst.',
-          faq_q4: 'Q. Offline und mobil nutzbar?',
-          faq_a4: 'A. Ja, optimiert für iPhone Safari, Android und Desktop.',
-          privacy_link: 'Datenschutz',
-          footer_top_link: 'Nach oben',
-          footer_disclaimer: 'Hinweis: Lokales Gratis-Tool ohne Haftung für Datenverlust oder Formatierungsfehler.',
-          msg_sel_info: '{sel} / {total} gew.',
-          msg_est_size: 'Gesch. Größe: {size}',
-          msg_pages_unit: '{n}S',
-          msg_err_encrypted: 'Passwortgeschützte PDFs können nicht verarbeitet werden. Bitte zuerst entsperren.',
-          msg_err_unsupported: 'Nicht unterstütztes Format (nur PDF / JPG / PNG).',
-          msg_err_load: 'Fehler beim Laden: {name}',
-          msg_err_no_pages: 'Keine Seiten zum Exportieren.',
-          msg_err_no_selected: 'Bitte mindestens eine Seite auswählen.',
-          msg_err_pdflib: 'pdf-lib.min.js konnte nicht geladen werden.',
-          msg_toast_cleared: 'Alle Daten und Speicher geleert',
-          msg_toast_undone: 'Vorheriger Zustand wiederhergestellt',
-          msg_toast_copied: 'URL kopiert',
-          msg_toast_sorted_asc: 'Sortiert nach Name (A→Z)',
-          msg_toast_sorted_desc: 'Sortiert nach Name (Z→A)',
-          msg_share_title: 'Schnell PDF Zusammenfügen v2',
-          msg_share_text: 'Kostenloses Offline-Tool zum PDF & JPG Zusammenfügen ohne Upload.'
+          page_title: "Schneller PDF-Merger v2 | Kostenlos & Lokal PDF und Bilder zusammenfügen",
+          app_title: "Schneller PDF-Merger v2",
+          app_subtitle: "PDF & Bilder (JPG/PNG) ohne Server-Upload lokal zusammenfügen und Seiten extrahieren",
+          share_btn: "🔗 Teilen",
+          disclaimer_bar_summary: "⚠ Hinweis & Haftungsausschluss (Tippen)",
+          disclaimer_bar_body: "Alle Verarbeitungen finden lokal in Ihrem Browser statt. Bitte sichern Sie wichtige Dokumente vorab.",
+          trust_banner_text: "🛡 Null Upload (100% lokal): Rechnungen und Verträge verlassen Ihr Gerät nicht.",
+          badge_offline: "Offline nutzbar",
+          badge_noreg: "Gratis ohne Konto",
+          badge_local: "PDF + JPG/PNG",
+          sec_upload_title: "1. PDF oder Bilder hinzufügen",
+          drop_title: "PDFs oder Bilder (JPG / PNG) hier ablegen",
+          drop_sub: "Mehrere Dateien gemischt zusammenfügen ohne Upload",
+          btn_select_files: "Dateien wählen",
+          opt_fit_a4: "Bilder automatisch auf A4-Größe anpassen",
+          opt_fit_a4_note: "Vereinheitlicht Belege und Smartphone-Fotos",
+          sec_files_title: "2. Geladene Dateien (Farbcodiert)",
+          btn_sort_asc: "Name A→Z↑",
+          btn_sort_desc: "Name Z→A↓",
+          btn_clear_all: "Alles leeren",
+          sec_pages_title: "3. Sortieren, drehen, löschen & extrahieren",
+          btn_undo: "↩ Rückgängig",
+          btn_sel_all: "Alle",
+          btn_sel_odd: "Ungerade",
+          btn_sel_even: "Gerade",
+          btn_sel_invert: "Umkehren",
+          btn_rotate_sel: "90° drehen",
+          btn_del_sel: "Auswahl löschen",
+          sec_output_title: "4. Dateiname & Download",
+          filename_placeholder: "Ausgabename (.pdf automatisch)",
+          btn_insert_date: "📅 Datum einfügen",
+          preset_label: "Tags:",
+          preset_invoice: "_Rechnung",
+          preset_receipt: "_Beleg",
+          preset_contract: "_Vertrag",
+          preset_estimate: "_Angebot",
+          preset_merged: "_Zusammengefuegt",
+          inline_trust_text: "🔒 100% lokal im Browser verarbeitet (Kein Upload)",
+          btn_merge_all: "📥 Alle zusammenfügen & laden",
+          btn_extract_sel: "✂ Nur Auswahl extrahieren",
+          progress_processing: "Wird verarbeitet...",
+          result_done: "PDF wurde erstellt und heruntergeladen.",
+          btn_clear_after_done: "🗑 Arbeitsdaten löschen (Datenschutz)",
+          result_disclaimer: "*Bitte prüfen Sie das PDF vor dem Versand oder der Archivierung.",
+          article_h2: "PDF lokal zusammenfügen ohne Upload | Funktionen & Anleitung",
+          article_intro: "Schneller PDF-Merger v2 verbindet PDFs und JPG/PNG-Bilder komplett offline im Browser.",
+          article_h3_features: "Vorteile der v2",
+          article_feat_1: "<strong>Farbcodes je Datei:</strong> Bis zu 8 Farben zur schnellen Zuordnung.",
+          article_feat_2: "<strong>PDF + Bilder mit A4-Anpassung:</strong> Saubere Ränder automatisch.",
+          article_feat_3: "<strong>Seiten-Extraktion & Rückgängig:</strong> Bis zu 10 Schritte zurück.",
+          article_feat_4: "<strong>Schnell-Tags:</strong> Datum und Kategorien per Klick.",
+          article_h3_howto: "In 4 Schritten",
+          article_step_1: "PDFs oder JPG/PNG hinzufügen.",
+          article_step_2: "Nach Namen sortieren oder per Drag & Drop ordnen.",
+          article_step_3: "Drehen, löschen oder Seiten auswählen.",
+          article_step_4: "Dateinamen vergeben und herunterladen.",
+          article_h3_faq: "Häufige Fragen (FAQ)",
+          faq_q1: "Q. Gibt es ein Seitenlimit?",
+          faq_a1: "A. Kein Serverlimit, nur der lokale Arbeitsspeicher begrenzt.",
+          faq_q2: "Q. Werden Dateien hochgeladen?",
+          faq_a2: "A. Nein, alles läuft lokal per pdf-lib.",
+          faq_q3: "Q. Gehen verschlüsselte PDFs?",
+          faq_a3: "A. Nein, bitte vorher entsperren.",
+          faq_q4: "Q. Funktioniert es offline?",
+          faq_a4: "A. Ja, auf iPhone Safari, Android und PC.",
+          footer_privacy: "Datenschutz",
+          footer_contact: "Kontakt",
+          footer_copy: "© 2026 Quick PDF Merger v2 — Lokale Verarbeitung.",
+          footer_disclaimer: "Hinweis: Kostenloses Tool ohne Gewähr.",
+          sel_info_tpl: "{sel} / {total} ausgew.",
+          est_size_tpl: "Gesch. Größe: {size}",
+          pages_unit: "Seiten",
+          img_label: "BILD",
+          err_encrypted: "'{name}' ist passwortgeschützt.",
+          err_unsupported: "'{name}' nicht unterstützt (nur PDF / JPG / PNG).",
+          err_corrupted: "Fehler beim Lesen von '{name}'.",
+          err_no_lib: "pdf-lib.min.js nicht gefunden.",
+          err_no_selection: "Bitte mindestens eine Seite wählen.",
+          err_no_pages: "Keine Seiten vorhanden.",
+          toast_undone: "Rückgängig gemacht",
+          toast_cleared: "Alle Daten gelöscht",
+          toast_sorted_asc: "Sortiert A→Z",
+          toast_sorted_desc: "Sortiert Z→A",
+          toast_copied: "URL kopiert",
+          toast_shared: "Teilen geöffnet",
+          toast_date_added: "Datum eingefügt",
+          toast_preset_added: "Tag hinzugefügt",
+          confirm_clear: "Alle geladenen Dateien wirklich löschen?",
+          btn_title_left: "Nach links",
+          btn_title_right: "Nach rechts",
+          btn_title_rotate: "90° drehen",
+          btn_title_delete: "Löschen"
         }
       };
+// ============================================================
+      // 2. 状態管理 & カラーパレット
+      // ============================================================
+      const FILE_COLORS = [
+        '#0f766e', // teal
+        '#0284c7', // sky
+        '#7c3aed', // violet
+        '#d97706', // amber
+        '#e11d48', // rose
+        '#16a34a', // green
+        '#4f46e5', // indigo
+        '#ea580c'  // orange
+      ];
 
-      // 状態管理
       let currentLang = 'ja';
-      let files = [];       // { id, name, type: 'pdf'|'jpg'|'png', size, pageCount, color, bytes: Uint8Array, thumbUrl?: string }
-      let pages = [];       // { uid, fileId, pageIndex (0-based), rotation (0/90/180/270), selected: bool }
-      let undoStack = [];   // 最大10履歴（pagesのディープコピー）
-      let dragSrcIndex = null;
-      let nextFileSeq = 1;
-      let nextPageSeq = 1;
+      let filesStore = [];       // { id, name, type: 'pdf'|'image', mime, size, color, bytes, pageCount, previewUrl }
+      let pagesList = [];        // { uid, fileId, pageIndex, rotation, selected }
+      let undoStack = [];        // 直前最大10回のスナップショット
+      let nextFileId = 1;
+      let nextPageUid = 1;
+      let draggedUid = null;
+      const MAX_UNDO = 10;
 
-      // DOM要素
-      const langSelect = document.getElementById('langSelect');
-      const dropzone = document.getElementById('dropzone');
-      const fileInput = document.getElementById('fileInput');
-      const selectFilesBtn = document.getElementById('selectFilesBtn');
-      const fitA4Checkbox = document.getElementById('fitA4Checkbox');
-      const errorAlert = document.getElementById('errorAlert');
-      const filesSection = document.getElementById('filesSection');
-      const fileList = document.getElementById('fileList');
-      const pagesSection = document.getElementById('pagesSection');
-      const pagesGrid = document.getElementById('pagesGrid');
-      const outputSection = document.getElementById('outputSection');
-      const selectionInfo = document.getElementById('selectionInfo');
-      const estimatedSizeText = document.getElementById('estimatedSizeText');
-      const outputFilename = document.getElementById('outputFilename');
-      const undoBtn = document.getElementById('undoBtn');
-      const progressWrap = document.getElementById('progressWrap');
-      const progressLabel = document.getElementById('progressLabel');
-      const progressPercent = document.getElementById('progressPercent');
-      const progressBarFill = document.getElementById('progressBarFill');
-      const resultBanner = document.getElementById('resultBanner');
-      const toastEl = document.getElementById('toast');
+      // ============================================================
+      // 3. DOM 要素
+      // ============================================================
+      const el = {
+        langSelect: document.getElementById('langSelect'),
+        shareBtnTop: document.getElementById('shareBtnTop'),
+        shareBtnResult: document.getElementById('shareBtnResult'),
+        dropzone: document.getElementById('dropzone'),
+        selectFilesBtn: document.getElementById('selectFilesBtn'),
+        fileInput: document.getElementById('fileInput'),
+        fitA4Checkbox: document.getElementById('fitA4Checkbox'),
+        errorAlert: document.getElementById('errorAlert'),
+        filesSection: document.getElementById('filesSection'),
+        fileList: document.getElementById('fileList'),
+        sortAscBtn: document.getElementById('sortAscBtn'),
+        sortDescBtn: document.getElementById('sortDescBtn'),
+        clearAllTopBtn: document.getElementById('clearAllTopBtn'),
+        pagesSection: document.getElementById('pagesSection'),
+        pagesGrid: document.getElementById('pagesGrid'),
+        undoBtn: document.getElementById('undoBtn'),
+        selectAllBtn: document.getElementById('selectAllBtn'),
+        selectOddBtn: document.getElementById('selectOddBtn'),
+        selectEvenBtn: document.getElementById('selectEvenBtn'),
+        invertSelBtn: document.getElementById('invertSelBtn'),
+        rotateSelBtn: document.getElementById('rotateSelBtn'),
+        deleteSelBtn: document.getElementById('deleteSelBtn'),
+        selectionInfo: document.getElementById('selectionInfo'),
+        outputSection: document.getElementById('outputSection'),
+        outputFilename: document.getElementById('outputFilename'),
+        insertDateBtn: document.getElementById('insertDateBtn'),
+        estimatedSizeText: document.getElementById('estimatedSizeText'),
+        mergeAllBtn: document.getElementById('mergeAllBtn'),
+        extractSelBtn: document.getElementById('extractSelBtn'),
+        progressWrap: document.getElementById('progressWrap'),
+        progressLabel: document.getElementById('progressLabel'),
+        progressPercent: document.getElementById('progressPercent'),
+        progressBarFill: document.getElementById('progressBarFill'),
+        resultBanner: document.getElementById('resultBanner'),
+        clearAfterDoneBtn: document.getElementById('clearAfterDoneBtn'),
+        toast: document.getElementById('toast')
+      };
 
-      // LocalStorage キー
-      const LS_LANG = 'qpdf_v2_lang';
-      const LS_FIT_A4 = 'qpdf_v2_fit_a4';
-      const LS_FILENAME = 'qpdf_v2_filename';
-
-      // 翻訳ヘルパー
+      // ============================================================
+      // 4. ユーティリティ関数
+      // ============================================================
       function t(key, vars) {
-        const dict = translations[currentLang] || translations.en;
-        let str = dict[key] || translations.ja[key] || key;
+        const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.ja;
+        let str = dict[key] !== undefined ? dict[key] : (TRANSLATIONS.ja[key] || key);
         if (vars) {
           Object.keys(vars).forEach(k => {
             str = str.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k]);
@@ -1850,281 +1943,288 @@ es: {
         return str;
       }
 
-      function detectLang() {
-        const nav = (navigator.language || 'en').toLowerCase().slice(0, 2);
-        return translations[nav] ? nav : 'en';
-      }
-
-      function applyLanguage(selectVal) {
-        currentLang = selectVal === 'auto' ? detectLang() : (translations[selectVal] ? selectVal : 'en');
-        document.documentElement.lang = currentLang;
-        document.title = t('page_title');
-
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-          const key = el.getAttribute('data-i18n');
-          const val = t(key);
-          if (val.indexOf('<strong>') !== -1) {
-            el.innerHTML = val;
-          } else {
-            el.textContent = val;
-          }
-        });
-
-        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-          el.setAttribute('placeholder', t(el.getAttribute('data-i18n-placeholder')));
-        });
-
-        updateCounters();
-        renderFiles();
-        renderPages();
-      }
-
+      let toastTimer = null;
       function showToast(msg) {
-        toastEl.textContent = msg;
-        toastEl.classList.add('show');
-        clearTimeout(showToast._timer);
-        showToast._timer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        el.toast.textContent = msg;
+        el.toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2600);
       }
 
       function showError(msg) {
-        errorAlert.textContent = msg;
-        errorAlert.classList.add('show');
+        el.errorAlert.textContent = msg;
+        el.errorAlert.classList.add('show');
       }
 
       function clearError() {
-        errorAlert.textContent = '';
-        errorAlert.classList.remove('show');
+        el.errorAlert.textContent = '';
+        el.errorAlert.classList.remove('show');
       }
 
       function formatBytes(bytes) {
-        if (bytes < 1024) return bytes + ' B';
-        if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+        if (!bytes || bytes <= 0) return '0 KB';
+        if (bytes < 1024 * 1024) {
+          return Math.max(1, Math.round(bytes / 1024)) + ' KB';
+        }
         return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
       }
 
-      // Undo 履歴保存（最大10）
-      function pushUndoState() {
-        undoStack.push(pages.map(p => ({ ...p })));
-        if (undoStack.length > 10) undoStack.shift();
-        undoBtn.disabled = undoStack.length === 0;
+      function getTodayYYYYMMDD() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}${m}${day}`;
       }
 
-      function handleUndo() {
-        if (undoStack.length === 0) return;
-        pages = undoStack.pop();
-        undoBtn.disabled = undoStack.length === 0;
-        renderPages();
-        updateCounters();
-        showToast(t('msg_toast_undone'));
+      function getFileById(id) {
+        return filesStore.find(f => f.id === id);
       }
 
-      // Blob URL 解放
-      function revokeFileThumb(fileObj) {
-        if (fileObj && fileObj.thumbUrl) {
-          URL.revokeObjectURL(fileObj.thumbUrl);
-          fileObj.thumbUrl = null;
-        }
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, s => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        })[s]);
       }
 
-      function clearAll() {
-        files.forEach(revokeFileThumb);
-        files = [];
-        pages = [];
-        undoStack = [];
-        undoBtn.disabled = true;
-        fileInput.value = '';
-        resultBanner.classList.remove('show');
-        clearError();
-        updateVisibility();
-        renderFiles();
-        renderPages();
-        updateCounters();
-        showToast(t('msg_toast_cleared'));
+      // ============================================================
+      // 5. 多言語切替 (AUTO + 8言語)
+      // ============================================================
+      function detectBrowserLang() {
+        const nav = (navigator.language || navigator.userLanguage || 'ja').toLowerCase();
+        const short = nav.split('-')[0];
+        return TRANSLATIONS[short] ? short : 'en';
       }
 
-      function updateVisibility() {
-        const hasPages = pages.length > 0;
-        filesSection.style.display = files.length > 0 ? '' : 'none';
-        pagesSection.style.display = hasPages ? '' : 'none';
-        outputSection.style.display = hasPages ? '' : 'none';
-      }
+      function applyLanguage(langValue) {
+        const target = langValue === 'auto' ? detectBrowserLang() : (TRANSLATIONS[langValue] ? langValue : 'ja');
+        currentLang = target;
+        document.documentElement.lang = target;
+        document.title = t('page_title');
 
-      function updateCounters() {
-        const selCount = pages.filter(p => p.selected).length;
-        selectionInfo.textContent = t('msg_sel_info', { sel: selCount, total: pages.length });
-
-        // 推定出力サイズ計算（ページ単位の比率で合算）
-        const fileMap = new Map(files.map(f => [f.id, f]));
-        let estBytes = 0;
-        pages.forEach(p => {
-          const f = fileMap.get(p.fileId);
-          if (f && f.pageCount > 0) {
-            estBytes += f.size / f.pageCount;
+        document.querySelectorAll('[data-i18n]').forEach(node => {
+          const key = node.getAttribute('data-i18n');
+          const val = t(key);
+          if (val.includes('<strong>')) {
+            node.innerHTML = val;
+          } else {
+            node.textContent = val;
           }
         });
-        estimatedSizeText.textContent = t('msg_est_size', { size: formatBytes(Math.round(estBytes)) });
+
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(node => {
+          node.placeholder = t(node.getAttribute('data-i18n-placeholder'));
+        });
+
+        renderAll();
       }
 
-      // ファイル読み込み（PDF + JPG / PNG）
-      async function handleFiles(fileListInput) {
-        clearError();
-        resultBanner.classList.remove('show');
+      // ============================================================
+      // 6. Undo（元に戻す：最大10回）
+      // ============================================================
+      function pushUndo() {
+        const snapshot = pagesList.map(p => ({ ...p }));
+        undoStack.push(snapshot);
+        if (undoStack.length > MAX_UNDO) {
+          undoStack.shift();
+        }
+        el.undoBtn.disabled = undoStack.length === 0;
+      }
 
-        if (!window.PDFLib) {
-          showError(t('msg_err_pdflib'));
+      function doUndo() {
+        if (undoStack.length === 0) return;
+        pagesList = undoStack.pop();
+        el.undoBtn.disabled = undoStack.length === 0;
+        renderAll();
+        showToast(t('toast_undone'));
+      }
+
+      // ============================================================
+      // 7. ファイル読み込み（PDF + JPG/PNG 混在対応）
+      // ============================================================
+      async function handleFiles(fileListObj) {
+        clearError();
+        if (!fileListObj || fileListObj.length === 0) return;
+
+        if (typeof window.PDFLib === 'undefined') {
+          showError(t('err_no_lib'));
           return;
         }
 
-        const incoming = Array.from(fileListInput || []);
-        if (incoming.length === 0) return;
+        const errors = [];
+        const files = Array.from(fileListObj);
 
-        let errors = [];
-
-        for (const file of incoming) {
-          const lowerName = (file.name || '').toLowerCase();
-          const mime = (file.type || '').toLowerCase();
-
-          const isPdf = mime === 'application/pdf' || lowerName.endsWith('.pdf');
-          const isJpg = mime === 'image/jpeg' || lowerName.endsWith('.jpg') || lowerName.endsWith('.jpeg');
-          const isPng = mime === 'image/png' || lowerName.endsWith('.png');
+        for (const file of files) {
+          const lowerName = file.name.toLowerCase();
+          const isPdf = file.type === 'application/pdf' || lowerName.endsWith('.pdf');
+          const isJpg = file.type === 'image/jpeg' || lowerName.endsWith('.jpg') || lowerName.endsWith('.jpeg');
+          const isPng = file.type === 'image/png' || lowerName.endsWith('.png');
 
           if (!isPdf && !isJpg && !isPng) {
-            errors.push(t('msg_err_unsupported'));
+            errors.push(t('err_unsupported', { name: file.name }));
             continue;
           }
 
           try {
             const arrayBuf = await file.arrayBuffer();
             const bytes = new Uint8Array(arrayBuf);
-            const color = FILE_COLORS[(nextFileSeq - 1) % FILE_COLORS.length];
-            const fileId = 'f_' + (nextFileSeq++);
+            const color = FILE_COLORS[(nextFileId - 1) % FILE_COLORS.length];
 
             if (isPdf) {
-              let pdfDoc;
-              try {
-                pdfDoc = await window.PDFLib.PDFDocument.load(bytes);
-              } catch (err) {
-                const msg = String(err && err.message ? err.message : err).toLowerCase();
-                if (msg.includes('encrypted') || msg.includes('password')) {
-                  errors.push(t('msg_err_encrypted'));
-                } else {
-                  errors.push(t('msg_err_load', { name: file.name }));
-                }
-                continue;
-              }
-              const pageCount = pdfDoc.getPageCount();
-              const fileObj = { id: fileId, name: file.name, type: 'pdf', size: file.size, pageCount, color, bytes, thumbUrl: null };
-              files.push(fileObj);
-              for (let i = 0; i < pageCount; i++) {
-                pages.push({ uid: 'p_' + (nextPageSeq++), fileId, pageIndex: i, rotation: 0, selected: false });
+              const pdfDoc = await window.PDFLib.PDFDocument.load(bytes, { ignoreEncryption: false });
+              const count = pdfDoc.getPageCount();
+              const fid = nextFileId++;
+              filesStore.push({
+                id: fid,
+                name: file.name,
+                type: 'pdf',
+                mime: 'application/pdf',
+                size: file.size,
+                color,
+                bytes,
+                pageCount: count,
+                previewUrl: null
+              });
+              for (let i = 0; i < count; i++) {
+                pagesList.push({
+                  uid: nextPageUid++,
+                  fileId: fid,
+                  pageIndex: i,
+                  rotation: 0,
+                  selected: false
+                });
               }
             } else {
-              const thumbUrl = URL.createObjectURL(file);
-              const imgType = isJpg ? 'jpg' : 'png';
-              const fileObj = { id: fileId, name: file.name, type: imgType, size: file.size, pageCount: 1, color, bytes, thumbUrl };
-              files.push(fileObj);
-              pages.push({ uid: 'p_' + (nextPageSeq++), fileId, pageIndex: 0, rotation: 0, selected: false });
+              // 画像 (JPG / PNG)
+              const blob = new Blob([bytes], { type: isPng ? 'image/png' : 'image/jpeg' });
+              const previewUrl = URL.createObjectURL(blob);
+              const fid = nextFileId++;
+              filesStore.push({
+                id: fid,
+                name: file.name,
+                type: 'image',
+                mime: isPng ? 'image/png' : 'image/jpeg',
+                size: file.size,
+                color,
+                bytes,
+                pageCount: 1,
+                previewUrl
+              });
+              pagesList.push({
+                uid: nextPageUid++,
+                fileId: fid,
+                pageIndex: 0,
+                rotation: 0,
+                selected: false
+              });
             }
-          } catch (e) {
-            errors.push(t('msg_err_load', { name: file.name }));
+          } catch (err) {
+            const msg = String(err && err.message ? err.message : err).toLowerCase();
+            if (msg.includes('encrypt') || msg.includes('password')) {
+              errors.push(t('err_encrypted', { name: file.name }));
+            } else {
+              errors.push(t('err_corrupted', { name: file.name }));
+            }
           }
         }
 
+        el.fileInput.value = '';
+        el.resultBanner.classList.remove('show');
         if (errors.length > 0) {
-          showError(Array.from(new Set(errors)).join(' '));
+          showError(errors.join('\n'));
         }
-
-        updateVisibility();
-        renderFiles();
-        renderPages();
-        updateCounters();
-        fileInput.value = '';
+        renderAll();
       }
 
-      // ファイル一覧描画
-      function renderFiles() {
-        fileList.innerHTML = '';
-        files.forEach(f => {
+      // ============================================================
+      // 8. 画面描画
+      // ============================================================
+      function renderAll() {
+        const hasFiles = filesStore.length > 0 && pagesList.length > 0;
+        el.filesSection.style.display = hasFiles ? 'block' : 'none';
+        el.pagesSection.style.display = hasFiles ? 'block' : 'none';
+        el.outputSection.style.display = hasFiles ? 'block' : 'none';
+
+        if (!hasFiles) return;
+
+        // 2. ファイル一覧
+        el.fileList.innerHTML = '';
+        filesStore.forEach(f => {
           const item = document.createElement('div');
           item.className = 'file-item';
           item.style.borderLeftColor = f.color;
-
-          const info = document.createElement('div');
-          info.className = 'file-item-info';
-
-          const dot = document.createElement('span');
-          dot.className = 'file-color-dot';
-          dot.style.backgroundColor = f.color;
-
-          const tag = document.createElement('span');
-          tag.className = 'file-type-tag';
-          tag.style.backgroundColor = f.color;
-          tag.textContent = f.type.toUpperCase();
-
-          const nameEl = document.createElement('span');
-          nameEl.className = 'file-name';
-          nameEl.textContent = f.name;
-          nameEl.title = f.name;
-
-          info.appendChild(dot);
-          info.appendChild(tag);
-          info.appendChild(nameEl);
-
-          const meta = document.createElement('span');
-          meta.className = 'file-meta';
-          meta.textContent = t('msg_pages_unit', { n: f.pageCount }) + ' / ' + formatBytes(f.size);
-
-          const rmBtn = document.createElement('button');
-          rmBtn.type = 'button';
-          rmBtn.className = 'btn btn-danger btn-sm';
-          rmBtn.textContent = '×';
-          rmBtn.setAttribute('aria-label', 'Remove ' + f.name);
-          rmBtn.addEventListener('click', () => {
-            pushUndoState();
-            revokeFileThumb(f);
-            files = files.filter(x => x.id !== f.id);
-            pages = pages.filter(p => p.fileId !== f.id);
-            updateVisibility();
-            renderFiles();
-            renderPages();
-            updateCounters();
-          });
-
-          item.appendChild(info);
-          item.appendChild(meta);
-          item.appendChild(rmBtn);
-          fileList.appendChild(item);
+          const tagLabel = f.type === 'pdf' ? 'PDF' : t('img_label');
+          item.innerHTML = `
+            <div class="file-item-info">
+              <span class="file-color-dot" style="background:${f.color};"></span>
+              <span class="file-type-tag" style="background:${f.color};">${escapeHtml(tagLabel)}</span>
+              <span class="file-name" title="${escapeHtml(f.name)}">${escapeHtml(f.name)}</span>
+            </div>
+            <div class="file-meta">${f.pageCount} ${escapeHtml(t('pages_unit'))} / ${formatBytes(f.size)}</div>
+          `;
+          el.fileList.appendChild(item);
         });
-      }
 
-      // ページグリッド描画
-      function renderPages() {
-        pagesGrid.innerHTML = '';
-        const fileMap = new Map(files.map(f => [f.id, f]));
+        // 3. ページグリッド
+        el.pagesGrid.innerHTML = '';
+        let selectedCount = 0;
 
-        pages.forEach((p, idx) => {
-          const f = fileMap.get(p.fileId);
+        pagesList.forEach((p, idx) => {
+          const f = getFileById(p.fileId);
           if (!f) return;
+          if (p.selected) selectedCount++;
 
           const card = document.createElement('div');
           card.className = 'page-card' + (p.selected ? ' selected' : '');
           card.style.borderTopColor = f.color;
           card.draggable = true;
-          card.dataset.index = idx;
+          card.dataset.uid = p.uid;
 
-          // ドラッグ＆ドロップ
+          const previewContent = f.type === 'image' && f.previewUrl
+            ? `<img src="${f.previewUrl}" alt="${escapeHtml(f.name)}" style="transform: rotate(${p.rotation}deg);">`
+            : `<div class="page-pdf-icon" style="transform: rotate(${p.rotation}deg);">
+                 <span>📄</span>
+                 <span class="page-pdf-num">P.${p.pageIndex + 1}</span>
+               </div>`;
+
+          const rotTag = p.rotation !== 0 ? `<span class="page-rotation-tag">${p.rotation}°</span>` : '';
+
+          card.innerHTML = `
+            <div class="page-card-head">
+              <label class="page-select-wrap">
+                <input type="checkbox" class="page-chk" data-uid="${p.uid}" ${p.selected ? 'checked' : ''}>
+                <span>#${idx + 1}</span>
+              </label>
+              <span class="page-badge" style="background:${f.color};" title="${escapeHtml(f.name)}">
+                ${f.type === 'pdf' ? 'PDF' : escapeHtml(t('img_label'))}
+              </span>
+            </div>
+            <div class="page-preview">
+              ${previewContent}
+              ${rotTag}
+            </div>
+            <div class="page-card-name" title="${escapeHtml(f.name)}">${escapeHtml(f.name)}</div>
+            <div class="page-actions">
+              <button type="button" class="page-btn btn-move-left" data-idx="${idx}" title="${escapeHtml(t('btn_title_left'))}" ${idx === 0 ? 'disabled' : ''}>←</button>
+              <button type="button" class="page-btn btn-move-right" data-idx="${idx}" title="${escapeHtml(t('btn_title_right'))}" ${idx === pagesList.length - 1 ? 'disabled' : ''}>→</button>
+              <button type="button" class="page-btn btn-rotate" data-uid="${p.uid}" title="${escapeHtml(t('btn_title_rotate'))}">⟳</button>
+              <button type="button" class="page-btn page-btn-del btn-delete" data-uid="${p.uid}" title="${escapeHtml(t('btn_title_delete'))}">🗑</button>
+            </div>
+          `;
+
+          // ドラッグ&ドロップ並べ替え
           card.addEventListener('dragstart', e => {
-            dragSrcIndex = idx;
+            draggedUid = p.uid;
             card.classList.add('dragging');
-            if (e.dataTransfer) e.dataTransfer.effectAllowed = 'move';
+            e.dataTransfer.effectAllowed = 'move';
           });
           card.addEventListener('dragend', () => {
             card.classList.remove('dragging');
-            document.querySelectorAll('.page-card.drag-over').forEach(el => el.classList.remove('drag-over'));
+            document.querySelectorAll('.page-card.drag-over').forEach(c => c.classList.remove('drag-over'));
           });
           card.addEventListener('dragover', e => {
             e.preventDefault();
-            card.classList.add('drag-over');
+            if (draggedUid !== p.uid) card.classList.add('drag-over');
           });
           card.addEventListener('dragleave', () => {
             card.classList.remove('drag-over');
@@ -2132,260 +2232,211 @@ es: {
           card.addEventListener('drop', e => {
             e.preventDefault();
             card.classList.remove('drag-over');
-            if (dragSrcIndex === null || dragSrcIndex === idx) return;
-            pushUndoState();
-            const moved = pages.splice(dragSrcIndex, 1)[0];
-            pages.splice(idx, 0, moved);
-            dragSrcIndex = null;
-            renderPages();
-            updateCounters();
+            if (draggedUid === null || draggedUid === p.uid) return;
+            const fromIdx = pagesList.findIndex(item => item.uid === draggedUid);
+            const toIdx = pagesList.findIndex(item => item.uid === p.uid);
+            if (fromIdx === -1 || toIdx === -1) return;
+            pushUndo();
+            const [moved] = pagesList.splice(fromIdx, 1);
+            pagesList.splice(toIdx, 0, moved);
+            draggedUid = null;
+            renderAll();
           });
 
-          // ヘッダー（選択チェック＋カラーバッジ）
-          const head = document.createElement('div');
-          head.className = 'page-card-head';
+          el.pagesGrid.appendChild(card);
+        });
 
-          const selLabel = document.createElement('label');
-          selLabel.className = 'page-select-wrap';
-          const chk = document.createElement('input');
-          chk.type = 'checkbox';
-          chk.checked = !!p.selected;
+        // 選択数 & 推定サイズ
+        el.selectionInfo.textContent = t('sel_info_tpl', { sel: selectedCount, total: pagesList.length });
+        const totalSize = filesStore.reduce((acc, f) => acc + f.size, 0);
+        el.estimatedSizeText.textContent = t('est_size_tpl', { size: formatBytes(totalSize) });
+        el.undoBtn.disabled = undoStack.length === 0;
+
+        // 動的ボタンイベント配線
+        el.pagesGrid.querySelectorAll('.page-chk').forEach(chk => {
           chk.addEventListener('change', () => {
-            p.selected = chk.checked;
-            card.classList.toggle('selected', p.selected);
-            updateCounters();
+            const uid = Number(chk.dataset.uid);
+            const page = pagesList.find(item => item.uid === uid);
+            if (page) page.selected = chk.checked;
+            renderAll();
           });
-          const numSpan = document.createElement('span');
-          numSpan.textContent = '#' + (idx + 1);
-          selLabel.appendChild(chk);
-          selLabel.appendChild(numSpan);
+        });
 
-          const badge = document.createElement('span');
-          badge.className = 'page-badge';
-          badge.style.backgroundColor = f.color;
-          badge.textContent = f.type === 'pdf' ? ('PDF p' + (p.pageIndex + 1)) : f.type.toUpperCase();
-
-          head.appendChild(selLabel);
-          head.appendChild(badge);
-
-          // プレビュー
-          const preview = document.createElement('div');
-          preview.className = 'page-preview';
-          if (f.thumbUrl) {
-            const img = document.createElement('img');
-            img.src = f.thumbUrl;
-            img.alt = f.name;
-            img.style.transform = 'rotate(' + p.rotation + 'deg)';
-            preview.appendChild(img);
-          } else {
-            const pdfIcon = document.createElement('div');
-            pdfIcon.className = 'page-pdf-icon';
-            pdfIcon.style.transform = 'rotate(' + p.rotation + 'deg)';
-            pdfIcon.innerHTML = '<span>📄</span><span class="page-pdf-num">p.' + (p.pageIndex + 1) + '</span>';
-            preview.appendChild(pdfIcon);
-          }
-          if (p.rotation !== 0) {
-            const rotTag = document.createElement('span');
-            rotTag.className = 'page-rotation-tag';
-            rotTag.textContent = p.rotation + '°';
-            preview.appendChild(rotTag);
-          }
-
-          // ファイル名
-          const nameDiv = document.createElement('div');
-          nameDiv.className = 'page-card-name';
-          nameDiv.textContent = f.name;
-          nameDiv.title = f.name;
-
-          // 操作ボタン
-          const actions = document.createElement('div');
-          actions.className = 'page-actions';
-
-          const btnLeft = document.createElement('button');
-          btnLeft.type = 'button';
-          btnLeft.className = 'page-btn';
-          btnLeft.textContent = '←';
-          btnLeft.disabled = idx === 0;
-          btnLeft.addEventListener('click', () => {
-            if (idx === 0) return;
-            pushUndoState();
-            const tmp = pages[idx - 1];
-            pages[idx - 1] = pages[idx];
-            pages[idx] = tmp;
-            renderPages();
+        el.pagesGrid.querySelectorAll('.btn-move-left').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.idx);
+            if (idx <= 0) return;
+            pushUndo();
+            [pagesList[idx - 1], pagesList[idx]] = [pagesList[idx], pagesList[idx - 1]];
+            renderAll();
           });
+        });
 
-          const btnRight = document.createElement('button');
-          btnRight.type = 'button';
-          btnRight.className = 'page-btn';
-          btnRight.textContent = '→';
-          btnRight.disabled = idx === pages.length - 1;
-          btnRight.addEventListener('click', () => {
-            if (idx === pages.length - 1) return;
-            pushUndoState();
-            const tmp = pages[idx + 1];
-            pages[idx + 1] = pages[idx];
-            pages[idx] = tmp;
-            renderPages();
+        el.pagesGrid.querySelectorAll('.btn-move-right').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.idx);
+            if (idx >= pagesList.length - 1) return;
+            pushUndo();
+            [pagesList[idx], pagesList[idx + 1]] = [pagesList[idx + 1], pagesList[idx]];
+            renderAll();
           });
+        });
 
-          const btnRot = document.createElement('button');
-          btnRot.type = 'button';
-          btnRot.className = 'page-btn';
-          btnRot.textContent = '↻';
-          btnRot.addEventListener('click', () => {
-            pushUndoState();
-            p.rotation = (p.rotation + 90) % 360;
-            renderPages();
+        el.pagesGrid.querySelectorAll('.btn-rotate').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const uid = Number(btn.dataset.uid);
+            const page = pagesList.find(item => item.uid === uid);
+            if (!page) return;
+            pushUndo();
+            page.rotation = (page.rotation + 90) % 360;
+            renderAll();
           });
+        });
 
-          const btnDel = document.createElement('button');
-          btnDel.type = 'button';
-          btnDel.className = 'page-btn page-btn-del';
-          btnDel.textContent = '×';
-          btnDel.addEventListener('click', () => {
-            pushUndoState();
-            pages.splice(idx, 1);
-            // 該当ファイルのページが0枚になった場合はサムネイル解放
-            const stillUsed = pages.some(pg => pg.fileId === f.id);
-            if (!stillUsed && f.thumbUrl) {
-              revokeFileThumb(f);
-              files = files.filter(x => x.id !== f.id);
-              renderFiles();
-            }
-            updateVisibility();
-            renderPages();
-            updateCounters();
+        el.pagesGrid.querySelectorAll('.btn-delete').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const uid = Number(btn.dataset.uid);
+            pushUndo();
+            pagesList = pagesList.filter(item => item.uid !== uid);
+            renderAll();
           });
-
-          actions.appendChild(btnLeft);
-          actions.appendChild(btnRight);
-          actions.appendChild(btnRot);
-          actions.appendChild(btnDel);
-
-          card.appendChild(head);
-          card.appendChild(preview);
-          card.appendChild(nameDiv);
-          card.appendChild(actions);
-          pagesGrid.appendChild(card);
         });
       }
 
-      // ファイル名ソート
-      function sortFiles(dir) {
-        if (files.length === 0) return;
-        pushUndoState();
-        files.sort((a, b) => dir === 'asc'
-          ? a.name.localeCompare(b.name, undefined, { numeric: true })
-          : b.name.localeCompare(a.name, undefined, { numeric: true })
-        );
-        const orderMap = new Map(files.map((f, i) => [f.id, i]));
-        pages.sort((a, b) => {
-          const oa = orderMap.get(a.fileId);
-          const ob = orderMap.get(b.fileId);
-          return oa !== ob ? oa - ob : a.pageIndex - b.pageIndex;
+      // ============================================================
+      // 9. ソート・一括操作・メモリクリア
+      // ============================================================
+      function sortByFilename(asc) {
+        if (pagesList.length === 0) return;
+        pushUndo();
+        const collator = new Intl.Collator(currentLang, { numeric: true, sensitivity: 'base' });
+        filesStore.sort((a, b) => asc ? collator.compare(a.name, b.name) : collator.compare(b.name, a.name));
+        const orderMap = new Map(filesStore.map((f, i) => [f.id, i]));
+        pagesList.sort((a, b) => {
+          const oa = orderMap.get(a.fileId) ?? 0;
+          const ob = orderMap.get(b.fileId) ?? 0;
+          if (oa !== ob) return oa - ob;
+          return a.pageIndex - b.pageIndex;
         });
-        renderFiles();
-        renderPages();
-        showToast(t(dir === 'asc' ? 'msg_toast_sorted_asc' : 'msg_toast_sorted_desc'));
+        renderAll();
+        showToast(t(asc ? 'toast_sorted_asc' : 'toast_sorted_desc'));
       }
 
-      // PDF生成・ダウンロード共通処理（全ページ結合 / 選択抽出）
-      async function exportPdf(selectedOnly) {
+      function clearAllData(skipConfirm) {
+        if (!skipConfirm && filesStore.length > 0) {
+          if (!window.confirm(t('confirm_clear'))) return;
+        }
+        // Blob URL 破棄（メモリリーク防止）
+        filesStore.forEach(f => {
+          if (f.previewUrl) {
+            try { URL.revokeObjectURL(f.previewUrl); } catch (_) {}
+          }
+        });
+        filesStore = [];
+        pagesList = [];
+        undoStack = [];
+        el.fileInput.value = '';
+        el.resultBanner.classList.remove('show');
+        el.progressWrap.classList.remove('show');
         clearError();
-        resultBanner.classList.remove('show');
+        renderAll();
+        showToast(t('toast_cleared'));
+      }
 
-        if (!window.PDFLib) {
-          showError(t('msg_err_pdflib'));
-          return;
-        }
+      // ============================================================
+      // 10. PDF結合 / 抽出エンジン（A4フィット対応・プログレスバー）
+      // ============================================================
+      function updateProgress(pct) {
+        const clamped = Math.max(0, Math.min(100, Math.round(pct)));
+        el.progressPercent.textContent = clamped + '%';
+        el.progressBarFill.style.width = clamped + '%';
+      }
 
-        const targetPages = selectedOnly ? pages.filter(p => p.selected) : pages;
+      async function generatePdf(onlySelected) {
+        clearError();
+        const targetPages = onlySelected ? pagesList.filter(p => p.selected) : pagesList;
         if (targetPages.length === 0) {
-          showError(t(selectedOnly ? 'msg_err_no_selected' : 'msg_err_no_pages'));
+          showError(t(onlySelected ? 'err_no_selection' : 'err_no_pages'));
           return;
         }
 
-        const fitA4 = !!fitA4Checkbox.checked;
-        const mergeBtn = document.getElementById('mergeAllBtn');
-        const extractBtn = document.getElementById('extractSelBtn');
-        mergeBtn.disabled = true;
-        extractBtn.disabled = true;
-
-        progressWrap.classList.add('show');
-        progressLabel.textContent = t('progress_processing');
-        progressPercent.textContent = '0%';
-        progressBarFill.style.width = '0%';
+        el.mergeAllBtn.disabled = true;
+        el.extractSelBtn.disabled = true;
+        el.resultBanner.classList.remove('show');
+        el.progressWrap.classList.add('show');
+        updateProgress(5);
 
         try {
           const { PDFDocument, degrees } = window.PDFLib;
-          const outPdf = await PDFDocument.create();
-          const fileMap = new Map(files.map(f => [f.id, f]));
+          const outDoc = await PDFDocument.create();
           const loadedPdfCache = new Map();
+          const fitA4 = el.fitA4Checkbox.checked;
 
-          // A4サイズ (pt)
+          // A4サイズ（pt）: 595.28 x 841.89
           const A4_W = 595.28;
           const A4_H = 841.89;
           const MARGIN = 24;
 
           for (let i = 0; i < targetPages.length; i++) {
             const p = targetPages[i];
-            const f = fileMap.get(p.fileId);
+            const f = getFileById(p.fileId);
             if (!f) continue;
 
             if (f.type === 'pdf') {
               let srcDoc = loadedPdfCache.get(f.id);
               if (!srcDoc) {
-                srcDoc = await PDFDocument.load(f.bytes);
+                srcDoc = await PDFDocument.load(f.bytes, { ignoreEncryption: false });
                 loadedPdfCache.set(f.id, srcDoc);
               }
-              const [copied] = await outPdf.copyPages(srcDoc, [p.pageIndex]);
-              if (p.rotation) {
-                const currentRot = copied.getRotation().angle || 0;
-                copied.setRotation(degrees((currentRot + p.rotation) % 360));
+              const [copied] = await outDoc.copyPages(srcDoc, [p.pageIndex]);
+              if (p.rotation !== 0) {
+                const currentAngle = copied.getRotation().angle || 0;
+                copied.setRotation(degrees((currentAngle + p.rotation) % 360));
               }
-              outPdf.addPage(copied);
+              outDoc.addPage(copied);
             } else {
-              const embedded = f.type === 'jpg'
-                ? await outPdf.embedJpg(f.bytes)
-                : await outPdf.embedPng(f.bytes);
-
-              const imgW = embedded.width;
-              const imgH = embedded.height;
+              // JPG / PNG 画像をページ化
+              const embeddedImg = f.mime === 'image/png'
+                ? await outDoc.embedPng(f.bytes)
+                : await outDoc.embedJpg(f.bytes);
+              const imgW = embeddedImg.width;
+              const imgH = embeddedImg.height;
 
               if (fitA4) {
                 const isLandscape = imgW > imgH;
                 const pageW = isLandscape ? A4_H : A4_W;
                 const pageH = isLandscape ? A4_W : A4_H;
-                const page = outPdf.addPage([pageW, pageH]);
-
-                const maxW = pageW - MARGIN * 2;
-                const maxH = pageH - MARGIN * 2;
-                const scale = Math.min(maxW / imgW, maxH / imgH, 1);
+                const page = outDoc.addPage([pageW, pageH]);
+                const availW = pageW - MARGIN * 2;
+                const availH = pageH - MARGIN * 2;
+                const scale = Math.min(availW / imgW, availH / imgH, 1);
                 const drawW = imgW * scale;
                 const drawH = imgH * scale;
-                const x = (pageW - drawW) / 2;
-                const y = (pageH - drawH) / 2;
-
-                page.drawImage(embedded, { x, y, width: drawW, height: drawH });
-                if (p.rotation) page.setRotation(degrees(p.rotation % 360));
+                page.drawImage(embeddedImg, {
+                  x: (pageW - drawW) / 2,
+                  y: (pageH - drawH) / 2,
+                  width: drawW,
+                  height: drawH
+                });
+                if (p.rotation !== 0) {
+                  page.setRotation(degrees(p.rotation % 360));
+                }
               } else {
-                const page = outPdf.addPage([imgW, imgH]);
-                page.drawImage(embedded, { x: 0, y: 0, width: imgW, height: imgH });
-                if (p.rotation) page.setRotation(degrees(p.rotation % 360));
+                const page = outDoc.addPage([imgW, imgH]);
+                page.drawImage(embeddedImg, { x: 0, y: 0, width: imgW, height: imgH });
+                if (p.rotation !== 0) {
+                  page.setRotation(degrees(p.rotation % 360));
+                }
               }
             }
 
-            const pct = Math.round(((i + 1) / targetPages.length) * 90);
-            progressPercent.textContent = pct + '%';
-            progressBarFill.style.width = pct + '%';
+            updateProgress(10 + ((i + 1) / targetPages.length) * 75);
           }
 
-          const pdfBytes = await outPdf.save();
-          progressPercent.textContent = '100%';
-          progressBarFill.style.width = '100%';
+          const pdfBytes = await outDoc.save();
+          updateProgress(95);
 
-          let rawName = (outputFilename.value || 'merged').trim();
+          let rawName = (el.outputFilename.value || 'merged').trim();
           rawName = rawName.replace(/[\\/:*?"<>|]/g, '_');
           if (!rawName.toLowerCase().endsWith('.pdf')) {
             rawName += '.pdf';
@@ -2399,172 +2450,157 @@ es: {
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
-          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          setTimeout(() => URL.revokeObjectURL(url), 3000);
 
-          resultBanner.classList.add('show');
+          updateProgress(100);
+          el.resultBanner.classList.add('show');
         } catch (err) {
-          showError(t('msg_err_load', { name: (err && err.message) ? err.message : 'PDF Export' }));
+          showError(t('err_corrupted', { name: el.outputFilename.value || 'PDF' }));
         } finally {
-          mergeBtn.disabled = false;
-          extractBtn.disabled = false;
-          setTimeout(() => progressWrap.classList.remove('show'), 700);
+          el.mergeAllBtn.disabled = false;
+          el.extractSelBtn.disabled = false;
         }
       }
 
-      // シェア機能（Web Share API + クリップボードフォールバック）
+      // ============================================================
+      // 11. シェア機能（Web Share API + クリップボードフォールバック）
+      // ============================================================
       async function shareTool() {
         const shareData = {
-          title: t('msg_share_title'),
-          text: t('msg_share_text'),
+          title: t('app_title'),
+          text: t('app_subtitle'),
           url: window.location.href
         };
         if (navigator.share) {
           try {
             await navigator.share(shareData);
+            showToast(t('toast_shared'));
             return;
-          } catch (e) { /* キャンセル時は何もしない */ }
+          } catch (_) {
+            // キャンセル時は何もしない
+          }
         }
         try {
           await navigator.clipboard.writeText(window.location.href);
-          showToast(t('msg_toast_copied'));
-        } catch (e) {
-          prompt('URL:', window.location.href);
+          showToast(t('toast_copied'));
+        } catch (_) {
+          const inp = document.createElement('input');
+          inp.value = window.location.href;
+          document.body.appendChild(inp);
+          inp.select();
+          document.execCommand('copy');
+          document.body.removeChild(inp);
+          showToast(t('toast_copied'));
         }
       }
 
-      // イベント登録
-      langSelect.addEventListener('change', () => {
-        localStorage.setItem(LS_LANG, langSelect.value);
-        applyLanguage(langSelect.value);
-      });
+      // ============================================================
+      // 12. イベントリスナー登録
+      // ============================================================
+      el.langSelect.addEventListener('change', () => applyLanguage(el.langSelect.value));
+      el.shareBtnTop.addEventListener('click', shareTool);
+      el.shareBtnResult.addEventListener('click', shareTool);
 
-      fitA4Checkbox.addEventListener('change', () => {
-        localStorage.setItem(LS_FIT_A4, fitA4Checkbox.checked ? '1' : '0');
-      });
-
-      outputFilename.addEventListener('input', () => {
-        localStorage.setItem(LS_FILENAME, outputFilename.value);
-      });
-
-      selectFilesBtn.addEventListener('click', e => {
+      el.selectFilesBtn.addEventListener('click', e => {
         e.stopPropagation();
-        fileInput.click();
+        el.fileInput.click();
       });
-      dropzone.addEventListener('click', () => fileInput.click());
-      dropzone.addEventListener('keydown', e => {
+      el.dropzone.addEventListener('click', () => el.fileInput.click());
+      el.dropzone.addEventListener('keydown', e => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          fileInput.click();
+          el.fileInput.click();
         }
       });
-      dropzone.addEventListener('dragover', e => {
-        e.preventDefault();
-        dropzone.classList.add('dragover');
+      el.fileInput.addEventListener('change', () => handleFiles(el.fileInput.files));
+
+      ['dragenter', 'dragover'].forEach(evtName => {
+        el.dropzone.addEventListener(evtName, e => {
+          e.preventDefault();
+          el.dropzone.classList.add('dragover');
+        });
       });
-      dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
-      dropzone.addEventListener('drop', e => {
-        e.preventDefault();
-        dropzone.classList.remove('dragover');
-        if (e.dataTransfer && e.dataTransfer.files) {
-          handleFiles(e.dataTransfer.files);
+      ['dragleave', 'drop'].forEach(evtName => {
+        el.dropzone.addEventListener(evtName, e => {
+          e.preventDefault();
+          el.dropzone.classList.remove('dragover');
+        });
+      });
+      el.dropzone.addEventListener('drop', e => {
+        handleFiles(e.dataTransfer.files);
+      });
+
+      el.sortAscBtn.addEventListener('click', () => sortByFilename(true));
+      el.sortDescBtn.addEventListener('click', () => sortByFilename(false));
+      el.clearAllTopBtn.addEventListener('click', () => clearAllData(false));
+      el.clearAfterDoneBtn.addEventListener('click', () => clearAllData(true));
+
+      el.undoBtn.addEventListener('click', doUndo);
+      el.selectAllBtn.addEventListener('click', () => {
+        pagesList.forEach(p => p.selected = true);
+        renderAll();
+      });
+      el.selectOddBtn.addEventListener('click', () => {
+        pagesList.forEach((p, idx) => p.selected = ((idx + 1) % 2 === 1));
+        renderAll();
+      });
+      el.selectEvenBtn.addEventListener('click', () => {
+        pagesList.forEach((p, idx) => p.selected = ((idx + 1) % 2 === 0));
+        renderAll();
+      });
+      el.invertSelBtn.addEventListener('click', () => {
+        pagesList.forEach(p => p.selected = !p.selected);
+        renderAll();
+      });
+      el.rotateSelBtn.addEventListener('click', () => {
+        const hasSel = pagesList.some(p => p.selected);
+        if (!hasSel) {
+          showError(t('err_no_selection'));
+          return;
         }
-      });
-      fileInput.addEventListener('change', () => handleFiles(fileInput.files));
-
-      document.getElementById('sortAscBtn').addEventListener('click', () => sortFiles('asc'));
-      document.getElementById('sortDescBtn').addEventListener('click', () => sortFiles('desc'));
-      document.getElementById('clearAllTopBtn').addEventListener('click', clearAll);
-      document.getElementById('clearAfterDoneBtn').addEventListener('click', clearAll);
-
-      undoBtn.addEventListener('click', handleUndo);
-
-      document.getElementById('selectAllBtn').addEventListener('click', () => {
-        pages.forEach(p => { p.selected = true; });
-        renderPages();
-        updateCounters();
-      });
-      document.getElementById('selectOddBtn').addEventListener('click', () => {
-        pages.forEach((p, i) => { p.selected = ((i + 1) % 2 === 1); });
-        renderPages();
-        updateCounters();
-      });
-      document.getElementById('selectEvenBtn').addEventListener('click', () => {
-        pages.forEach((p, i) => { p.selected = ((i + 1) % 2 === 0); });
-        renderPages();
-        updateCounters();
-      });
-      document.getElementById('invertSelBtn').addEventListener('click', () => {
-        pages.forEach(p => { p.selected = !p.selected; });
-        renderPages();
-        updateCounters();
-      });
-      document.getElementById('rotateSelBtn').addEventListener('click', () => {
-        if (!pages.some(p => p.selected)) return;
-        pushUndoState();
-        pages.forEach(p => {
+        clearError();
+        pushUndo();
+        pagesList.forEach(p => {
           if (p.selected) p.rotation = (p.rotation + 90) % 360;
         });
-        renderPages();
+        renderAll();
       });
-      document.getElementById('deleteSelBtn').addEventListener('click', () => {
-        if (!pages.some(p => p.selected)) return;
-        pushUndoState();
-        pages = pages.filter(p => !p.selected);
-        // 未使用ファイルのサムネイル解放
-        const usedIds = new Set(pages.map(p => p.fileId));
-        files = files.filter(f => {
-          if (!usedIds.has(f.id)) {
-            revokeFileThumb(f);
-            return false;
-          }
-          return true;
-        });
-        updateVisibility();
-        renderFiles();
-        renderPages();
-        updateCounters();
+      el.deleteSelBtn.addEventListener('click', () => {
+        const hasSel = pagesList.some(p => p.selected);
+        if (!hasSel) {
+          showError(t('err_no_selection'));
+          return;
+        }
+        clearError();
+        pushUndo();
+        pagesList = pagesList.filter(p => !p.selected);
+        renderAll();
       });
 
-      document.getElementById('insertDateBtn').addEventListener('click', () => {
-        const d = new Date();
-        const ymd = d.getFullYear() +
-          String(d.getMonth() + 1).padStart(2, '0') +
-          String(d.getDate()).padStart(2, '0');
-        const cur = (outputFilename.value || '').trim().replace(/\.pdf$/i, '');
-        outputFilename.value = cur ? (cur + '_' + ymd) : ymd;
-        localStorage.setItem(LS_FILENAME, outputFilename.value);
+      el.insertDateBtn.addEventListener('click', () => {
+        const dateStr = getTodayYYYYMMDD();
+        const cur = (el.outputFilename.value || '').trim();
+        if (!cur.includes(dateStr)) {
+          el.outputFilename.value = cur ? `${dateStr}_${cur}` : dateStr;
+        }
+        showToast(t('toast_date_added'));
       });
 
-      document.querySelectorAll('.preset-chip').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const key = btn.getAttribute('data-preset-key');
+      document.querySelectorAll('.preset-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const key = chip.getAttribute('data-preset-key');
           const tag = t(key);
-          const cur = (outputFilename.value || '').trim().replace(/\.pdf$/i, '');
-          outputFilename.value = cur + tag;
-          localStorage.setItem(LS_FILENAME, outputFilename.value);
+          const cur = (el.outputFilename.value || '').trim();
+          el.outputFilename.value = cur + tag;
+          showToast(t('toast_preset_added'));
         });
       });
 
-      document.getElementById('mergeAllBtn').addEventListener('click', () => exportPdf(false));
-      document.getElementById('extractSelBtn').addEventListener('click', () => exportPdf(true));
-      document.getElementById('shareBtnTop').addEventListener('click', shareTool);
-      document.getElementById('shareBtnResult').addEventListener('click', shareTool);
+      el.mergeAllBtn.addEventListener('click', () => generatePdf(false));
+      el.extractSelBtn.addEventListener('click', () => generatePdf(true));
 
-      // 初期化
-      const savedLang = localStorage.getItem(LS_LANG) || 'auto';
-      langSelect.value = savedLang;
-
-      const savedFitA4 = localStorage.getItem(LS_FIT_A4);
-      if (savedFitA4 !== null) {
-        fitA4Checkbox.checked = savedFitA4 === '1';
-      }
-
-      const savedFilename = localStorage.getItem(LS_FILENAME);
-      if (savedFilename) {
-        outputFilename.value = savedFilename;
-      }
-
-      applyLanguage(savedLang);
+      // 初期化（AUTO 言語判定）
+      applyLanguage('auto');
     })();
   </script>
 </body>
